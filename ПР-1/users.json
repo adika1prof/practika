@@ -1,0 +1,26 @@
+{
+  "adiya666": {
+    "password_hash": "d43403a2c3dae4e4332bf99111e6e066ecda233354d5fa44484dff058e483bb8",
+    "balance": 400.0,
+    "blocked": true,
+    "failed_attempts": 3
+  },
+  "sabinka123": {
+    "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "balance": 600.0,
+    "blocked": true,
+    "failed_attempts": 3
+  },
+  "dosymbek": {
+    "password_hash": "42b1952a934a95fac95c238607be30a41f68c8f47ecbb9c36b3be619bcb5ff9c",
+    "balance": 1100.0,
+    "blocked": true,
+    "failed_attempts": 3
+  },
+  "mariya": {
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "balance": 3400.0,
+    "blocked": false,
+    "failed_attempts": 0
+  }
+}

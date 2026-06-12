@@ -1,0 +1,14 @@
+[
+  {
+    "type": "transfer_in",
+    "amount": 100.0,
+    "date": "2026-05-16 12:42:38",
+    "note": "← adiya666"
+  },
+  {
+    "type": "transfer_in",
+    "amount": 500.0,
+    "date": "2026-05-19 08:56:57",
+    "note": "← mariya"
+  }
+]

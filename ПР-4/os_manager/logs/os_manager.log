@@ -1,0 +1,58 @@
+2026-05-20 04:14:42 | INFO | test | info-сообщение
+2026-05-20 04:14:42 | WARNING | test | warning-сообщение
+2026-05-20 04:14:42 | ERROR | test | error-сообщение
+2026-05-20 04:14:45 | INFO | system_info | Секция ОС выведена
+2026-05-20 04:14:46 | INFO | system_info | Секция CPU выведена, загрузка 1.0%
+2026-05-20 04:14:46 | INFO | system_info | Секция памяти выведена
+2026-05-20 04:14:50 | INFO | process_manager | Поиск 'python': найдено 1
+2026-05-20 04:14:50 | INFO | process_manager | Детали процесса PID=650 выведены
+2026-05-20 04:57:27 | INFO | file_manager | create_file: /tmp/tmplqu706up/test.txt
+2026-05-20 04:57:27 | INFO | file_manager | create_folder: /tmp/tmplqu706up/subdir
+2026-05-20 04:57:27 | INFO | file_manager | list_dir: /tmp/tmplqu706up, элементов: 2
+2026-05-20 04:57:27 | INFO | file_manager | file_hash: /tmp/tmplqu706up/test.txt
+2026-05-20 04:57:27 | INFO | file_manager | create_zip: /tmp/tmplqu706up/test.txt -> /tmp/tmplqu706up/test.zip
+2026-05-20 04:57:27 | INFO | file_manager | list_zip: /tmp/tmplqu706up/test.zip, файлов: 1
+2026-05-20 04:57:27 | INFO | file_manager | search '*.txt' в /tmp/tmplqu706up: 1 результатов
+2026-05-20 04:57:27 | INFO | file_manager | dir_stats /tmp/tmplqu706up: 2 файлов, 116 B
+2026-05-20 04:57:31 | INFO | task_scheduler | add_task: 'hello' type=once param=2 cmd=echo Hello from scheduler
+2026-05-20 04:57:31 | INFO | task_scheduler | list_tasks: 1 задач
+2026-05-20 04:57:33 | INFO | task_scheduler | Запуск задачи 'hello': echo Hello from scheduler
+2026-05-20 04:57:33 | INFO | task_scheduler | Задача 'hello' выполнена успешно
+2026-05-20 04:57:34 | INFO | task_scheduler | list_tasks: 1 задач
+2026-05-20 04:57:34 | INFO | task_scheduler | delete_task: 'hello'
+2026-05-20 10:20:49 | INFO | main | Программа запущена
+2026-05-20 10:32:24 | INFO | main | Переход в подсистему: Информация о системе
+2026-05-20 10:32:24 | INFO | system_info | Запуск: информация о системе
+2026-05-20 10:32:24 | INFO | system_info | Секция ОС выведена
+2026-05-20 10:32:25 | INFO | system_info | Секция CPU выведена, загрузка 10.1%
+2026-05-20 10:32:26 | INFO | system_info | Секция памяти выведена
+2026-05-20 10:32:26 | WARNING | system_info | Не удалось получить внешний IP
+2026-05-20 10:32:26 | INFO | system_info | Секция сети выведена
+2026-05-20 10:34:09 | INFO | main | Переход в подсистему: Менеджер процессов
+2026-05-20 10:34:14 | INFO | process_manager | Список процессов: 245 записей, sort=cpu
+2026-05-20 10:35:08 | INFO | process_manager | Поиск 'Code.exe': найдено 11
+2026-05-20 10:36:51 | INFO | process_manager | Детали процесса PID=348 выведены
+2026-05-20 10:39:27 | INFO | main | Переход в подсистему: Файловый менеджер
+2026-05-20 10:40:15 | INFO | file_manager | list_dir: C:\Users\ДосымбекА\Desktop\ПР-4, элементов: 2
+2026-05-20 10:41:32 | INFO | file_manager | show_tree: C:\Users\ДосымбекА\Desktop\ПР-4, глубина=2
+2026-05-20 10:42:47 | INFO | file_manager | create_file: C:\Users\ДосымбекА\Desktop\ПР-4\test.txt
+2026-05-20 10:44:51 | INFO | file_manager | create_zip: C:\Users\ДосымбекА\Desktop\ПР-4\test.txt -> C:\Users\ДосымбекА\Desktop\ПР-4\archive.zip
+2026-05-20 10:46:16 | INFO | main | Переход в подсистему: Мониторинг ресурсов
+2026-05-20 10:47:21 | INFO | resource_monitor | Живой мониторинг запущен
+2026-05-20 10:47:40 | INFO | resource_monitor | Живой мониторинг остановлен
+2026-05-20 10:48:39 | INFO | resource_monitor | Живой мониторинг запущен
+2026-05-20 10:49:04 | INFO | resource_monitor | Живой мониторинг остановлен
+2026-05-20 10:50:00 | INFO | main | Переход в подсистему: Планировщик задач
+2026-05-20 10:50:57 | INFO | task_scheduler | add_task: 'TestTask' type=once param=2.0 cmd=echo Hello
+2026-05-20 10:50:59 | INFO | task_scheduler | Запуск задачи 'TestTask': echo Hello
+2026-05-20 10:50:59 | INFO | task_scheduler | Задача 'TestTask' выполнена успешно
+2026-05-20 10:52:58 | INFO | task_scheduler | list_tasks: 1 задач
+2026-05-20 10:56:32 | INFO | task_scheduler | add_task: 'adiya' type=once param=5.0 cmd=dir
+2026-05-20 10:56:37 | INFO | task_scheduler | Запуск задачи 'adiya': dir
+2026-05-20 10:56:37 | INFO | task_scheduler | Задача 'adiya' выполнена успешно
+2026-05-20 10:56:59 | INFO | task_scheduler | list_tasks: 2 задач
+2026-05-20 10:58:17 | INFO | main | Переход в подсистему: Просмотр логов
+2026-05-20 10:59:39 | INFO | main | Переход в подсистему: Просмотр логов
+2026-05-20 11:03:33 | INFO | main | Переход в подсистему: Мониторинг ресурсов
+2026-05-20 11:04:37 | INFO | main | Переход в подсистему: Файловый менеджер
+2026-05-23 10:56:54 | INFO | main | Программа запущена

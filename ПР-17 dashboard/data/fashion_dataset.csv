@@ -1,0 +1,1081 @@
+date,brand,tier,category,initial_price,discount_percent,popularity_score,sales_volume
+2022-01-01,Zara,mass,Knitwear,64.22,17.1,9313,466
+2022-01-01,Bottega Veneta,luxury,Knitwear,4159.87,0.9,865,13
+2022-01-01,H&M,mass,Suits,39.21,13.3,11929,256
+2022-01-01,Balenciaga,luxury,Knitwear,922.95,1.9,1212,32
+2022-01-01,Mango,mid,Dresses,136.88,17.1,5462,146
+2022-01-01,COS,mid,Dresses,64.48,17.7,2869,172
+2022-01-01,Stone Island,premium,Dresses,1118.03,7.4,1629,49
+2022-01-01,Acne Studios,premium,Accessories,852.34,7.5,2339,35
+2022-01-01,Prada,luxury,Accessories,3047.26,1.4,1371,18
+2022-01-07,H&M,mass,Outerwear,46.09,22.9,4159,633
+2022-01-07,Mango,mid,Knitwear,151.84,22.5,8342,295
+2022-01-07,COS,mid,Dresses,216.87,15.4,3902,172
+2022-01-07,Zara,mass,Outerwear,97.8,37.9,7305,511
+2022-01-13,Stone Island,premium,Suits,859.21,4.4,1484,54
+2022-01-13,H&M,mass,Knitwear,65.52,46.0,2727,152
+2022-01-13,Zara,mass,Bags,44.81,22.4,6148,0
+2022-01-13,Acne Studios,premium,Bags,807.56,10.8,2367,73
+2022-01-13,COS,mid,Footwear,123.63,16.1,3477,132
+2022-01-13,Mango,mid,Dresses,48.58,23.8,4493,190
+2022-01-19,COS,mid,Knitwear,136.11,15.7,3804,198
+2022-01-19,Zara,mass,Footwear,55.83,37.3,5924,473
+2022-01-19,H&M,mass,Outerwear,91.3,25.9,6531,591
+2022-01-19,Prada,luxury,Bags,2496.05,3.6,1055,8
+2022-01-19,Mango,mid,Footwear,86.41,32.0,7077,206
+2022-01-19,Balenciaga,luxury,Suits,2853.79,2.5,1053,24
+2022-01-19,Bottega Veneta,luxury,Outerwear,2828.48,1.0,239,11
+2022-01-25,Stone Island,premium,Accessories,1110.62,5.8,1244,34
+2022-01-25,COS,mid,Footwear,150.75,7.4,3565,70
+2022-01-25,Mango,mid,Bags,140.55,18.5,4525,311
+2022-01-25,H&M,mass,Dresses,84.94,42.9,7736,442
+2022-01-25,Zara,mass,Footwear,55.92,21.1,3054,314
+2022-01-25,Acne Studios,premium,Outerwear,934.25,11.3,2122,51
+2022-01-31,COS,mid,Knitwear,74.14,7.6,3288,253
+2022-01-31,H&M,mass,Accessories,17.69,47.1,8531,161
+2022-01-31,Mango,mid,Outerwear,155.83,16.5,6761,195
+2022-01-31,Zara,mass,Denim,78.28,33.9,7124,439
+2022-02-06,COS,mid,Bags,238.68,12.9,4356,136
+2022-02-06,Balenciaga,luxury,Bags,3110.82,2.3,862,29
+2022-02-06,H&M,mass,Knitwear,69.01,25.0,6835,248
+2022-02-06,Prada,luxury,Bags,2492.29,4.5,1050,6
+2022-02-06,Stone Island,premium,Footwear,788.74,3.2,1239,42
+2022-02-06,Zara,mass,Knitwear,91.31,22.1,10931,469
+2022-02-06,Bottega Veneta,luxury,Denim,5100.24,1.5,784,12
+2022-02-06,Mango,mid,Dresses,140.7,12.4,4425,311
+2022-02-06,Acne Studios,premium,Knitwear,272.57,6.6,2066,38
+2022-02-12,H&M,mass,Footwear,39.1,33.1,8274,311
+2022-02-12,Mango,mid,Outerwear,163.88,14.9,5922,523
+2022-02-12,Zara,mass,Knitwear,73.76,21.8,8483,243
+2022-02-12,COS,mid,Knitwear,250.84,26.0,4572,119
+2022-02-18,H&M,mass,Footwear,39.25,54.5,9497,540
+2022-02-18,Mango,mid,Footwear,50.64,33.2,8019,473
+2022-02-18,Acne Studios,premium,Footwear,275.68,6.2,1737,17
+2022-02-18,COS,mid,Outerwear,193.71,11.1,3332,241
+2022-02-18,Zara,mass,Dresses,31.2,25.8,9513,208
+2022-02-18,Stone Island,premium,Footwear,436.38,7.6,1630,41
+2022-02-24,COS,mid,Accessories,132.44,19.3,2454,265
+2022-02-24,Prada,luxury,Outerwear,2796.14,3.1,870,12
+2022-02-24,Bottega Veneta,luxury,Outerwear,2893.95,1.4,618,16
+2022-02-24,Balenciaga,luxury,Dresses,1304.01,2.8,1079,22
+2022-02-24,Mango,mid,Accessories,145.62,26.6,4644,186
+2022-02-24,H&M,mass,Footwear,17.47,37.9,8420,711
+2022-02-24,Zara,mass,Outerwear,82.14,38.7,5136,454
+2022-03-02,Mango,mid,Dresses,190.32,17.4,3216,86
+2022-03-02,H&M,mass,Suits,67.24,20.8,9017,479
+2022-03-02,Stone Island,premium,Dresses,295.8,4.6,2500,79
+2022-03-02,Acne Studios,premium,Outerwear,303.17,7.4,2034,49
+2022-03-02,Zara,mass,Outerwear,131.16,30.1,10773,251
+2022-03-02,COS,mid,Dresses,218.97,16.0,3642,104
+2022-03-08,COS,mid,Accessories,79.56,7.6,3859,96
+2022-03-08,Mango,mid,Knitwear,140.91,7.0,4872,249
+2022-03-08,H&M,mass,Denim,48.98,41.0,6363,517
+2022-03-08,Zara,mass,Knitwear,56.87,12.5,7353,598
+2022-03-15,Balenciaga,luxury,Knitwear,722.19,1.9,1697,18
+2022-03-15,Bottega Veneta,luxury,Accessories,4630.67,1.1,820,15
+2022-03-15,H&M,mass,Dresses,30.77,28.1,8292,219
+2022-03-15,Prada,luxury,Dresses,1202.62,2.5,753,14
+2022-03-15,Zara,mass,Footwear,57.89,16.9,8873,519
+2022-03-15,Acne Studios,premium,Bags,986.89,3.2,1898,41
+2022-03-15,Stone Island,premium,Footwear,435.19,4.3,1614,36
+2022-03-15,COS,mid,Knitwear,124.14,7.0,2521,146
+2022-03-15,Mango,mid,Accessories,183.87,11.7,6643,315
+2022-03-21,Mango,mid,Accessories,177.53,24.0,4959,312
+2022-03-21,Zara,mass,Footwear,105.57,36.7,6393,369
+2022-03-21,H&M,mass,Denim,49.5,38.5,5670,236
+2022-03-21,COS,mid,Accessories,153.23,1.1,6565,210
+2022-03-27,Zara,mass,Outerwear,119.83,13.2,11339,391
+2022-03-27,Acne Studios,premium,Outerwear,458.72,10.9,1883,47
+2022-03-27,Stone Island,premium,Dresses,317.5,4.8,815,73
+2022-03-27,H&M,mass,Bags,77.2,38.4,3729,936
+2022-03-27,Mango,mid,Knitwear,163.19,31.3,5003,380
+2022-03-27,COS,mid,Outerwear,69.31,17.8,3768,289
+2022-04-02,Balenciaga,luxury,Denim,1053.53,2.7,1160,32
+2022-04-02,Mango,mid,Bags,145.57,27.7,5505,136
+2022-04-02,Zara,mass,Footwear,61.7,24.0,10610,649
+2022-04-02,H&M,mass,Suits,94.12,28.6,5826,655
+2022-04-02,Bottega Veneta,luxury,Footwear,4801.15,1.2,584,11
+2022-04-02,Prada,luxury,Bags,1935.84,2.9,110,32
+2022-04-02,COS,mid,Dresses,131.65,16.1,4632,206
+2022-04-08,COS,mid,Suits,175.57,13.8,4037,223
+2022-04-08,Mango,mid,Bags,196.34,21.3,5090,372
+2022-04-08,Zara,mass,Dresses,120.64,17.8,8347,585
+2022-04-08,Acne Studios,premium,Denim,418.97,11.8,1453,46
+2022-04-08,Stone Island,premium,Outerwear,302.87,4.7,1922,35
+2022-04-08,H&M,mass,Footwear,19.14,38.8,4282,511
+2022-04-14,Mango,mid,Dresses,77.15,26.4,7158,283
+2022-04-14,COS,mid,Knitwear,174.88,11.1,2406,66
+2022-04-14,Zara,mass,Footwear,86.46,35.8,8451,685
+2022-04-14,H&M,mass,Knitwear,65.97,24.6,10529,369
+2022-04-20,COS,mid,Dresses,66.52,20.2,2279,203
+2022-04-20,Prada,luxury,Outerwear,1887.79,2.8,952,12
+2022-04-20,Mango,mid,Accessories,157.41,39.7,6905,89
+2022-04-20,Acne Studios,premium,Suits,485.56,8.9,2185,36
+2022-04-20,Zara,mass,Suits,82.42,24.1,8390,183
+2022-04-20,H&M,mass,Suits,25.38,34.0,7058,915
+2022-04-20,Balenciaga,luxury,Outerwear,1115.88,2.1,1698,14
+2022-04-20,Stone Island,premium,Accessories,313.76,6.8,918,76
+2022-04-20,Bottega Veneta,luxury,Accessories,2746.43,0.8,1108,8
+2022-04-26,COS,mid,Accessories,162.3,18.6,1996,107
+2022-04-26,H&M,mass,Knitwear,52.56,31.5,9500,398
+2022-04-26,Mango,mid,Dresses,131.48,22.6,6404,324
+2022-04-26,Zara,mass,Bags,80.93,38.2,7988,482
+2022-05-02,Stone Island,premium,Suits,1142.39,2.0,2100,28
+2022-05-02,H&M,mass,Outerwear,79.45,19.8,10021,153
+2022-05-02,COS,mid,Suits,76.83,11.1,2914,267
+2022-05-02,Zara,mass,Outerwear,67.83,20.3,10447,386
+2022-05-02,Acne Studios,premium,Suits,436.4,11.8,2392,60
+2022-05-02,Mango,mid,Bags,136.83,17.2,5977,253
+2022-05-08,H&M,mass,Outerwear,23.18,44.8,7674,639
+2022-05-08,Bottega Veneta,luxury,Outerwear,3673.88,1.5,824,8
+2022-05-08,COS,mid,Denim,159.03,14.4,3847,175
+2022-05-08,Zara,mass,Denim,42.73,23.8,10887,477
+2022-05-08,Prada,luxury,Outerwear,854.73,3.0,1359,31
+2022-05-08,Balenciaga,luxury,Outerwear,2901.77,3.6,1278,38
+2022-05-08,Mango,mid,Denim,79.01,21.8,4906,186
+2022-05-14,Stone Island,premium,Dresses,1079.72,6.6,2388,7
+2022-05-14,COS,mid,Dresses,257.5,13.9,3084,118
+2022-05-14,Acne Studios,premium,Bags,587.09,5.0,2438,33
+2022-05-14,Mango,mid,Footwear,161.13,24.0,3049,362
+2022-05-14,H&M,mass,Knitwear,30.62,43.9,8131,679
+2022-05-14,Zara,mass,Dresses,107.43,41.4,9003,370
+2022-05-20,Mango,mid,Dresses,70.3,33.1,7102,277
+2022-05-20,Zara,mass,Accessories,37.58,34.6,7558,177
+2022-05-20,H&M,mass,Footwear,68.27,38.9,9805,607
+2022-05-20,COS,mid,Denim,91.96,11.9,5287,196
+2022-05-27,Stone Island,premium,Dresses,310.57,7.1,1753,36
+2022-05-27,Acne Studios,premium,Denim,415.04,5.6,2191,13
+2022-05-27,H&M,mass,Denim,35.75,14.9,7720,680
+2022-05-27,COS,mid,Bags,180.07,16.7,3406,78
+2022-05-27,Balenciaga,luxury,Bags,831.66,2.3,1411,13
+2022-05-27,Prada,luxury,Suits,3335.08,3.6,920,33
+2022-05-27,Mango,mid,Dresses,124.65,10.8,3511,231
+2022-05-27,Zara,mass,Bags,108.87,2.0,9442,356
+2022-05-27,Bottega Veneta,luxury,Denim,3277.44,0.8,506,11
+2022-06-02,H&M,mass,Dresses,17.55,33.5,5328,728
+2022-06-02,Zara,mass,Denim,57.07,25.2,8152,491
+2022-06-02,Mango,mid,Denim,162.73,15.7,7933,237
+2022-06-02,COS,mid,Suits,188.08,23.3,2904,104
+2022-06-08,Acne Studios,premium,Dresses,775.67,6.9,2131,41
+2022-06-08,Stone Island,premium,Denim,442.17,6.1,1844,30
+2022-06-08,Zara,mass,Footwear,74.29,18.8,12146,420
+2022-06-08,COS,mid,Suits,234.32,13.6,1736,182
+2022-06-08,Mango,mid,Bags,164.07,8.9,7513,470
+2022-06-08,H&M,mass,Suits,84.33,44.6,7672,419
+2022-06-14,Zara,mass,Accessories,53.58,11.6,8722,837
+2022-06-14,Mango,mid,Dresses,40.45,16.2,2862,423
+2022-06-14,Prada,luxury,Bags,732.2,3.6,779,16
+2022-06-14,Balenciaga,luxury,Suits,2874.05,3.0,914,24
+2022-06-14,Bottega Veneta,luxury,Bags,1707.33,1.6,683,19
+2022-06-14,COS,mid,Dresses,71.82,18.3,2878,295
+2022-06-14,H&M,mass,Suits,77.17,41.9,8088,419
+2022-06-20,Zara,mass,Knitwear,29.89,32.7,7910,326
+2022-06-20,Acne Studios,premium,Suits,520.9,9.5,3292,80
+2022-06-20,COS,mid,Bags,85.51,15.2,4498,161
+2022-06-20,Stone Island,premium,Suits,536.84,6.2,1466,47
+2022-06-20,Mango,mid,Outerwear,151.19,23.4,3939,530
+2022-06-20,H&M,mass,Footwear,32.25,20.3,10855,461
+2022-06-26,Zara,mass,Knitwear,71.5,23.9,11488,549
+2022-06-26,Mango,mid,Bags,49.08,19.7,7650,507
+2022-06-26,COS,mid,Accessories,189.13,6.5,3616,138
+2022-06-26,H&M,mass,Dresses,38.65,33.5,11253,554
+2022-07-02,H&M,mass,Outerwear,36.57,41.7,8532,239
+2022-07-02,Stone Island,premium,Outerwear,588.24,3.8,1316,16
+2022-07-02,Mango,mid,Bags,111.38,34.6,6738,276
+2022-07-02,Balenciaga,luxury,Knitwear,1504.94,2.1,1165,9
+2022-07-02,COS,mid,Footwear,200.52,26.5,1674,162
+2022-07-02,Bottega Veneta,luxury,Outerwear,2627.7,1.0,901,7
+2022-07-02,Prada,luxury,Footwear,1027.11,1.3,934,20
+2022-07-02,Acne Studios,premium,Knitwear,755.33,9.9,2469,12
+2022-07-02,Zara,mass,Dresses,44.72,20.1,12105,659
+2022-07-08,COS,mid,Knitwear,86.0,14.6,2212,144
+2022-07-08,H&M,mass,Denim,15.82,38.6,8065,732
+2022-07-08,Mango,mid,Footwear,146.18,28.4,3971,282
+2022-07-08,Zara,mass,Knitwear,71.34,41.6,6053,328
+2022-07-14,H&M,mass,Dresses,80.3,45.7,6275,410
+2022-07-14,Mango,mid,Dresses,45.31,30.6,4237,388
+2022-07-14,Stone Island,premium,Denim,658.42,5.4,1233,59
+2022-07-14,Zara,mass,Accessories,27.14,44.7,10809,553
+2022-07-14,Acne Studios,premium,Suits,740.79,4.7,1880,92
+2022-07-14,COS,mid,Bags,65.33,17.4,4259,164
+2022-07-20,Zara,mass,Accessories,43.73,24.4,5875,503
+2022-07-20,Prada,luxury,Accessories,952.61,3.1,1166,2
+2022-07-20,Balenciaga,luxury,Knitwear,1101.43,2.6,1057,24
+2022-07-20,COS,mid,Suits,102.75,16.7,6145,74
+2022-07-20,Bottega Veneta,luxury,Denim,2515.68,1.3,647,10
+2022-07-20,H&M,mass,Outerwear,58.34,4.2,6834,811
+2022-07-20,Mango,mid,Accessories,105.67,27.3,3470,261
+2022-07-26,H&M,mass,Dresses,43.81,22.2,9736,453
+2022-07-26,COS,mid,Footwear,69.45,15.9,3885,196
+2022-07-26,Zara,mass,Bags,85.2,34.1,8176,359
+2022-07-26,Mango,mid,Suits,80.79,15.5,5042,336
+2022-07-26,Acne Studios,premium,Accessories,512.11,7.8,3034,53
+2022-07-26,Stone Island,premium,Accessories,357.97,6.3,1648,34
+2022-08-01,COS,mid,Suits,208.34,11.9,4325,162
+2022-08-01,Zara,mass,Outerwear,32.06,19.3,10663,217
+2022-08-01,Mango,mid,Suits,128.13,11.5,3656,490
+2022-08-01,H&M,mass,Bags,32.75,23.0,5532,358
+2022-08-08,Zara,mass,Suits,91.97,41.4,15066,370
+2022-08-08,Acne Studios,premium,Dresses,405.91,7.2,2907,43
+2022-08-08,Prada,luxury,Footwear,737.11,1.8,1381,0
+2022-08-08,Mango,mid,Suits,115.65,19.3,5664,411
+2022-08-08,H&M,mass,Suits,16.27,10.3,5058,297
+2022-08-08,Bottega Veneta,luxury,Dresses,720.41,1.3,453,12
+2022-08-08,COS,mid,Dresses,182.7,14.6,2423,100
+2022-08-08,Balenciaga,luxury,Footwear,2324.3,1.3,1003,22
+2022-08-08,Stone Island,premium,Knitwear,499.04,8.0,1417,101
+2022-08-14,COS,mid,Accessories,162.83,19.4,2751,192
+2022-08-14,Mango,mid,Footwear,84.0,19.7,8197,455
+2022-08-14,Zara,mass,Knitwear,98.78,26.0,9257,556
+2022-08-14,H&M,mass,Bags,77.28,39.6,10189,472
+2022-08-20,Acne Studios,premium,Accessories,657.46,2.5,2051,48
+2022-08-20,Zara,mass,Dresses,51.26,40.7,6385,528
+2022-08-20,Stone Island,premium,Suits,371.35,3.5,1160,63
+2022-08-20,Mango,mid,Suits,58.99,11.1,3427,224
+2022-08-20,COS,mid,Outerwear,149.97,15.0,5624,201
+2022-08-20,H&M,mass,Dresses,76.93,57.9,6335,980
+2022-08-26,Bottega Veneta,luxury,Knitwear,1293.22,1.4,843,19
+2022-08-26,Mango,mid,Denim,100.84,27.9,5764,266
+2022-08-26,COS,mid,Suits,92.7,13.9,2418,200
+2022-08-26,Balenciaga,luxury,Denim,2808.85,1.8,630,10
+2022-08-26,H&M,mass,Suits,47.9,50.2,6398,529
+2022-08-26,Zara,mass,Knitwear,29.56,39.9,9346,304
+2022-08-26,Prada,luxury,Footwear,600.03,2.7,630,14
+2022-09-01,Zara,mass,Bags,22.42,29.7,5499,601
+2022-09-01,Stone Island,premium,Knitwear,882.79,4.5,2259,39
+2022-09-01,COS,mid,Accessories,106.58,17.5,4659,152
+2022-09-01,H&M,mass,Denim,27.75,38.2,6436,414
+2022-09-01,Acne Studios,premium,Accessories,762.09,8.7,1384,47
+2022-09-01,Mango,mid,Knitwear,67.15,30.0,4958,242
+2022-09-07,H&M,mass,Footwear,77.16,30.1,11219,399
+2022-09-07,Mango,mid,Bags,134.09,25.1,3438,0
+2022-09-07,COS,mid,Denim,57.68,10.4,6240,146
+2022-09-07,Zara,mass,Accessories,40.75,41.0,6119,557
+2022-09-13,Zara,mass,Footwear,49.2,35.5,11841,496
+2022-09-13,COS,mid,Suits,72.61,11.0,2062,75
+2022-09-13,Balenciaga,luxury,Dresses,1257.56,0.1,1415,22
+2022-09-13,Stone Island,premium,Suits,399.92,2.5,2467,58
+2022-09-13,H&M,mass,Bags,59.14,35.8,7017,372
+2022-09-13,Acne Studios,premium,Knitwear,573.16,15.5,2408,28
+2022-09-13,Prada,luxury,Bags,779.18,3.1,1040,11
+2022-09-13,Mango,mid,Accessories,51.64,23.6,4675,0
+2022-09-13,Bottega Veneta,luxury,Knitwear,3406.7,0.3,884,9
+2022-09-19,Mango,mid,Knitwear,125.08,20.8,4327,336
+2022-09-19,H&M,mass,Footwear,48.64,24.1,11521,882
+2022-09-19,Zara,mass,Knitwear,69.51,37.2,7983,298
+2022-09-19,COS,mid,Footwear,178.91,6.6,1721,226
+2022-09-25,Mango,mid,Footwear,110.38,25.0,4374,323
+2022-09-25,Stone Island,premium,Outerwear,723.47,4.3,2586,57
+2022-09-25,H&M,mass,Outerwear,19.24,27.9,9269,627
+2022-09-25,Acne Studios,premium,Denim,405.26,5.5,2479,26
+2022-09-25,Zara,mass,Outerwear,44.17,36.6,8001,628
+2022-09-25,COS,mid,Accessories,184.48,17.1,2049,250
+2022-10-01,H&M,mass,Outerwear,50.46,44.1,7491,354
+2022-10-01,Zara,mass,Footwear,65.19,33.3,7939,882
+2022-10-01,Bottega Veneta,luxury,Suits,4094.24,1.1,629,8
+2022-10-01,Balenciaga,luxury,Suits,1676.51,2.7,1045,21
+2022-10-01,Prada,luxury,Denim,1559.29,4.2,815,16
+2022-10-01,COS,mid,Bags,94.69,8.5,3867,101
+2022-10-01,Mango,mid,Bags,44.49,22.9,5113,260
+2022-10-07,Mango,mid,Footwear,68.67,24.7,4926,189
+2022-10-07,Acne Studios,premium,Accessories,354.0,8.8,1813,43
+2022-10-07,H&M,mass,Accessories,38.49,41.9,5683,345
+2022-10-07,COS,mid,Accessories,91.37,16.1,3636,63
+2022-10-07,Stone Island,premium,Denim,498.58,3.8,1230,65
+2022-10-07,Zara,mass,Bags,39.02,18.6,11109,432
+2022-10-13,Mango,mid,Footwear,131.11,14.9,7601,253
+2022-10-13,COS,mid,Bags,152.53,25.4,5697,219
+2022-10-13,H&M,mass,Outerwear,28.24,31.9,6698,562
+2022-10-13,Zara,mass,Knitwear,37.48,26.7,8050,545
+2022-10-20,Bottega Veneta,luxury,Suits,3786.94,0.4,1019,17
+2022-10-20,Acne Studios,premium,Dresses,697.15,9.1,2089,56
+2022-10-20,Zara,mass,Footwear,23.72,26.8,10510,350
+2022-10-20,Balenciaga,luxury,Accessories,2052.46,0.9,1681,34
+2022-10-20,Mango,mid,Denim,44.04,17.9,5253,295
+2022-10-20,Prada,luxury,Knitwear,1002.88,3.7,1185,7
+2022-10-20,Stone Island,premium,Dresses,285.89,6.1,2549,68
+2022-10-20,H&M,mass,Outerwear,70.65,0.0,5875,763
+2022-10-20,COS,mid,Bags,101.86,19.1,3523,252
+2022-10-26,Zara,mass,Knitwear,55.18,35.6,7486,570
+2022-10-26,COS,mid,Outerwear,134.86,12.9,2201,161
+2022-10-26,Mango,mid,Outerwear,87.42,13.3,6425,252
+2022-10-26,H&M,mass,Suits,36.82,35.8,9510,894
+2022-11-01,COS,mid,Footwear,161.98,12.1,2687,138
+2022-11-01,Stone Island,premium,Denim,466.26,5.4,3214,36
+2022-11-01,Mango,mid,Outerwear,40.47,23.9,5414,362
+2022-11-01,Acne Studios,premium,Suits,282.09,9.2,3020,44
+2022-11-01,Zara,mass,Dresses,38.64,35.0,8863,532
+2022-11-01,H&M,mass,Denim,32.93,34.7,8631,707
+2022-11-07,Mango,mid,Footwear,44.48,22.7,2841,225
+2022-11-07,Zara,mass,Bags,32.18,45.3,8778,304
+2022-11-07,COS,mid,Knitwear,69.11,17.3,889,175
+2022-11-07,Prada,luxury,Outerwear,3078.56,5.8,855,20
+2022-11-07,H&M,mass,Outerwear,75.24,36.7,9839,621
+2022-11-07,Balenciaga,luxury,Dresses,966.72,1.7,1269,31
+2022-11-07,Bottega Veneta,luxury,Accessories,2094.34,1.0,816,14
+2022-11-13,Stone Island,premium,Knitwear,563.54,1.8,1467,70
+2022-11-13,COS,mid,Footwear,201.22,12.5,4951,228
+2022-11-13,Acne Studios,premium,Bags,429.74,8.3,1659,64
+2022-11-13,H&M,mass,Knitwear,63.27,43.3,11505,385
+2022-11-13,Mango,mid,Suits,133.78,13.4,6165,135
+2022-11-13,Zara,mass,Suits,101.85,36.5,11351,265
+2022-11-19,H&M,mass,Denim,76.2,37.4,7532,548
+2022-11-19,COS,mid,Dresses,173.32,18.9,1832,183
+2022-11-19,Zara,mass,Accessories,49.72,41.5,9948,512
+2022-11-19,Mango,mid,Knitwear,165.52,40.6,2763,539
+2022-11-25,Zara,mass,Denim,100.93,28.2,10861,668
+2022-11-25,Mango,mid,Suits,52.62,18.7,4438,355
+2022-11-25,Prada,luxury,Bags,1517.93,3.5,810,14
+2022-11-25,Acne Studios,premium,Dresses,303.23,9.3,1490,70
+2022-11-25,Stone Island,premium,Suits,396.02,5.4,2020,56
+2022-11-25,Balenciaga,luxury,Denim,1533.35,0.8,1011,22
+2022-11-25,H&M,mass,Knitwear,37.73,24.3,9084,603
+2022-11-25,COS,mid,Suits,132.35,18.6,945,115
+2022-11-25,Bottega Veneta,luxury,Knitwear,1469.82,0.6,650,13
+2022-12-01,Zara,mass,Accessories,86.75,28.1,11072,536
+2022-12-01,H&M,mass,Knitwear,53.06,36.5,8375,527
+2022-12-01,COS,mid,Footwear,117.75,9.6,4637,89
+2022-12-01,Mango,mid,Dresses,118.57,18.5,3701,291
+2022-12-07,Stone Island,premium,Bags,949.78,7.6,2084,79
+2022-12-07,Mango,mid,Footwear,160.42,19.7,5524,327
+2022-12-07,COS,mid,Suits,200.96,13.7,5156,94
+2022-12-07,Zara,mass,Accessories,109.55,16.7,4815,454
+2022-12-07,Acne Studios,premium,Outerwear,352.75,7.0,2574,61
+2022-12-07,H&M,mass,Footwear,62.39,40.4,4771,823
+2022-12-13,Prada,luxury,Suits,1758.06,3.6,992,17
+2022-12-13,Mango,mid,Dresses,51.44,35.9,3616,0
+2022-12-13,H&M,mass,Dresses,23.02,34.4,8516,840
+2022-12-13,Bottega Veneta,luxury,Suits,3468.36,1.6,582,11
+2022-12-13,Zara,mass,Footwear,28.41,19.6,14547,113
+2022-12-13,Balenciaga,luxury,Dresses,1366.31,3.2,1368,27
+2022-12-13,COS,mid,Suits,195.4,8.7,3335,192
+2022-12-19,Stone Island,premium,Accessories,465.07,3.7,2429,57
+2022-12-19,H&M,mass,Knitwear,87.22,45.5,4562,554
+2022-12-19,Mango,mid,Suits,63.21,18.5,8426,483
+2022-12-19,Acne Studios,premium,Suits,639.13,9.1,1798,65
+2022-12-19,COS,mid,Suits,130.48,22.7,1905,161
+2022-12-19,Zara,mass,Bags,52.22,23.9,8852,277
+2022-12-25,Zara,mass,Knitwear,74.61,24.7,6826,541
+2022-12-25,H&M,mass,Footwear,20.09,36.6,10450,309
+2022-12-25,Mango,mid,Dresses,116.36,14.0,5324,203
+2022-12-25,COS,mid,Outerwear,163.45,16.2,2920,196
+2023-01-01,Balenciaga,luxury,Knitwear,1517.44,1.0,971,26
+2023-01-01,H&M,mass,Outerwear,21.25,11.7,10198,421
+2023-01-01,Acne Studios,premium,Knitwear,552.08,6.0,2047,73
+2023-01-01,Stone Island,premium,Dresses,557.22,6.6,2879,79
+2023-01-01,Prada,luxury,Outerwear,1192.06,2.4,1196,14
+2023-01-01,Zara,mass,Denim,89.23,51.4,13353,853
+2023-01-01,Mango,mid,Footwear,162.07,17.0,5201,214
+2023-01-01,COS,mid,Knitwear,220.82,18.0,3988,61
+2023-01-01,Bottega Veneta,luxury,Footwear,1032.75,1.2,310,14
+2023-01-07,COS,mid,Bags,207.49,19.2,3431,178
+2023-01-07,Zara,mass,Footwear,124.77,36.1,3491,459
+2023-01-07,Mango,mid,Denim,80.78,26.6,4542,178
+2023-01-07,H&M,mass,Knitwear,85.19,33.4,6634,596
+2023-01-13,Zara,mass,Denim,106.58,23.6,4401,298
+2023-01-13,Mango,mid,Outerwear,154.7,10.9,5444,244
+2023-01-13,Acne Studios,premium,Accessories,241.72,7.9,1602,40
+2023-01-13,Stone Island,premium,Knitwear,783.4,6.6,973,38
+2023-01-13,H&M,mass,Dresses,76.18,30.5,3182,668
+2023-01-13,COS,mid,Footwear,167.09,2.9,4049,232
+2023-01-19,Bottega Veneta,luxury,Outerwear,2786.38,1.3,714,15
+2023-01-19,H&M,mass,Accessories,51.35,44.1,4559,71
+2023-01-19,Prada,luxury,Accessories,2413.88,4.7,1023,27
+2023-01-19,Zara,mass,Suits,43.95,44.3,7449,413
+2023-01-19,COS,mid,Dresses,156.59,20.2,4134,194
+2023-01-19,Mango,mid,Knitwear,109.36,25.9,6675,276
+2023-01-19,Balenciaga,luxury,Suits,1010.29,2.5,1213,23
+2023-01-25,Zara,mass,Dresses,81.81,37.3,11892,491
+2023-01-25,Mango,mid,Dresses,122.34,14.5,5291,401
+2023-01-25,Stone Island,premium,Accessories,957.49,6.3,1326,60
+2023-01-25,COS,mid,Footwear,210.42,12.8,4644,128
+2023-01-25,Acne Studios,premium,Bags,388.7,7.8,2808,90
+2023-01-25,H&M,mass,Bags,28.91,39.3,10260,748
+2023-01-31,COS,mid,Bags,133.15,17.8,4375,212
+2023-01-31,H&M,mass,Footwear,37.62,46.7,9473,499
+2023-01-31,Zara,mass,Bags,88.1,44.2,4791,450
+2023-01-31,Mango,mid,Footwear,98.85,25.9,5478,124
+2023-02-06,H&M,mass,Accessories,51.31,18.3,11839,703
+2023-02-06,Prada,luxury,Denim,3436.1,3.2,807,16
+2023-02-06,Zara,mass,Footwear,64.93,25.7,13441,425
+2023-02-06,Bottega Veneta,luxury,Bags,2083.54,0.9,556,24
+2023-02-06,Stone Island,premium,Dresses,976.99,2.7,2080,29
+2023-02-06,Balenciaga,luxury,Dresses,1835.21,2.0,763,11
+2023-02-06,Acne Studios,premium,Accessories,340.17,7.4,408,44
+2023-02-06,Mango,mid,Denim,88.53,24.8,7437,418
+2023-02-06,COS,mid,Accessories,218.73,18.3,3975,10
+2023-02-12,Zara,mass,Accessories,77.25,18.9,8026,218
+2023-02-12,COS,mid,Suits,100.43,14.6,4669,217
+2023-02-12,Mango,mid,Suits,105.35,26.1,5410,381
+2023-02-12,H&M,mass,Footwear,35.6,29.7,5028,814
+2023-02-18,Stone Island,premium,Accessories,1073.05,4.5,713,44
+2023-02-18,COS,mid,Accessories,146.85,14.7,4395,212
+2023-02-18,Zara,mass,Outerwear,69.39,43.1,12047,529
+2023-02-18,Acne Studios,premium,Knitwear,682.05,11.3,1981,42
+2023-02-18,Mango,mid,Outerwear,68.57,29.6,6330,379
+2023-02-18,H&M,mass,Bags,88.12,37.7,7891,575
+2023-02-24,COS,mid,Dresses,237.62,9.7,4449,166
+2023-02-24,Bottega Veneta,luxury,Suits,3667.73,1.4,621,6
+2023-02-24,H&M,mass,Dresses,80.86,29.4,9294,611
+2023-02-24,Balenciaga,luxury,Bags,2403.89,1.0,914,25
+2023-02-24,Zara,mass,Footwear,93.23,23.4,11642,430
+2023-02-24,Mango,mid,Footwear,184.2,18.7,4785,240
+2023-02-24,Prada,luxury,Knitwear,2418.59,1.9,1041,0
+2023-03-02,COS,mid,Accessories,78.2,24.6,3925,192
+2023-03-02,Stone Island,premium,Suits,723.0,5.9,1309,85
+2023-03-02,H&M,mass,Denim,80.73,21.4,8720,775
+2023-03-02,Mango,mid,Knitwear,73.69,24.3,6496,263
+2023-03-02,Acne Studios,premium,Dresses,624.3,4.9,2730,60
+2023-03-02,Zara,mass,Outerwear,98.09,26.0,8833,537
+2023-03-08,H&M,mass,Bags,57.25,37.5,6383,888
+2023-03-08,Zara,mass,Accessories,89.23,29.2,12725,220
+2023-03-08,COS,mid,Accessories,237.44,16.4,1426,233
+2023-03-08,Mango,mid,Suits,141.28,13.0,5348,444
+2023-03-15,H&M,mass,Suits,33.64,23.7,7935,196
+2023-03-15,Stone Island,premium,Outerwear,801.83,4.0,1424,52
+2023-03-15,Bottega Veneta,luxury,Outerwear,3799.28,1.0,731,5
+2023-03-15,Prada,luxury,Bags,3908.72,3.4,682,10
+2023-03-15,Mango,mid,Denim,196.45,24.0,5242,414
+2023-03-15,Balenciaga,luxury,Outerwear,667.62,1.9,958,17
+2023-03-15,COS,mid,Suits,95.23,9.1,2728,187
+2023-03-15,Zara,mass,Dresses,76.76,34.7,8864,502
+2023-03-15,Acne Studios,premium,Outerwear,623.73,6.2,2224,56
+2023-03-21,Mango,mid,Suits,70.82,33.0,5021,515
+2023-03-21,COS,mid,Bags,236.73,19.3,4662,76
+2023-03-21,Zara,mass,Bags,124.33,26.9,9402,324
+2023-03-21,H&M,mass,Accessories,83.79,38.3,6926,135
+2023-03-27,H&M,mass,Knitwear,17.78,30.1,6362,1025
+2023-03-27,COS,mid,Bags,188.87,15.4,3155,99
+2023-03-27,Zara,mass,Knitwear,35.57,36.7,7504,324
+2023-03-27,Acne Studios,premium,Suits,567.53,6.6,2034,61
+2023-03-27,Mango,mid,Accessories,70.24,22.3,4899,487
+2023-03-27,Stone Island,premium,Knitwear,328.0,5.1,2026,66
+2023-04-02,Balenciaga,luxury,Accessories,1875.89,2.8,1142,40
+2023-04-02,Bottega Veneta,luxury,Outerwear,3974.21,1.1,991,19
+2023-04-02,H&M,mass,Outerwear,40.71,26.4,9814,608
+2023-04-02,Mango,mid,Suits,181.75,23.7,5620,246
+2023-04-02,Prada,luxury,Accessories,1170.53,2.7,749,9
+2023-04-02,Zara,mass,Footwear,100.67,24.5,10985,481
+2023-04-02,COS,mid,Bags,140.27,9.2,2150,234
+2023-04-08,Acne Studios,premium,Dresses,240.08,3.7,2026,61
+2023-04-08,Zara,mass,Accessories,104.69,21.8,10929,522
+2023-04-08,Stone Island,premium,Footwear,805.13,3.6,1921,52
+2023-04-08,COS,mid,Footwear,219.92,11.4,3713,118
+2023-04-08,H&M,mass,Suits,81.13,31.7,6641,467
+2023-04-08,Mango,mid,Dresses,73.12,24.1,5793,488
+2023-04-14,COS,mid,Knitwear,157.01,19.9,2614,242
+2023-04-14,Zara,mass,Footwear,112.21,21.0,8643,449
+2023-04-14,H&M,mass,Knitwear,98.25,27.5,7971,285
+2023-04-14,Mango,mid,Suits,92.74,24.7,7374,273
+2023-04-20,H&M,mass,Knitwear,67.74,37.9,12151,343
+2023-04-20,COS,mid,Footwear,78.1,17.8,3713,252
+2023-04-20,Stone Island,premium,Bags,595.91,3.6,1823,63
+2023-04-20,Bottega Veneta,luxury,Suits,3154.02,0.3,780,5
+2023-04-20,Mango,mid,Denim,115.14,21.3,1827,230
+2023-04-20,Prada,luxury,Dresses,2804.78,0.2,766,26
+2023-04-20,Zara,mass,Suits,66.61,21.4,11661,690
+2023-04-20,Balenciaga,luxury,Footwear,3119.58,1.9,1604,22
+2023-04-20,Acne Studios,premium,Outerwear,437.96,5.5,1951,30
+2023-04-26,COS,mid,Accessories,198.85,21.0,3479,78
+2023-04-26,Mango,mid,Suits,71.01,29.6,6634,347
+2023-04-26,H&M,mass,Footwear,45.59,32.4,5641,464
+2023-04-26,Zara,mass,Dresses,106.73,23.7,12030,433
+2023-05-02,Mango,mid,Suits,57.33,17.6,4684,212
+2023-05-02,Zara,mass,Suits,58.73,25.7,10881,384
+2023-05-02,Acne Studios,premium,Footwear,806.67,12.0,1820,81
+2023-05-02,H&M,mass,Bags,61.02,43.1,9445,421
+2023-05-02,Stone Island,premium,Footwear,394.1,3.3,2513,85
+2023-05-02,COS,mid,Knitwear,214.84,13.5,3289,131
+2023-05-08,Bottega Veneta,luxury,Dresses,4432.64,1.0,1109,8
+2023-05-08,Zara,mass,Denim,122.17,22.0,8953,530
+2023-05-08,COS,mid,Denim,261.05,6.2,3929,115
+2023-05-08,Mango,mid,Bags,153.53,6.4,7225,457
+2023-05-08,Balenciaga,luxury,Suits,3354.5,2.2,840,29
+2023-05-08,Prada,luxury,Denim,2405.37,1.2,879,9
+2023-05-08,H&M,mass,Denim,24.21,27.0,11264,711
+2023-05-14,Stone Island,premium,Knitwear,1076.14,5.4,2287,68
+2023-05-14,Zara,mass,Bags,90.13,10.4,7569,632
+2023-05-14,Acne Studios,premium,Accessories,387.8,6.8,2679,96
+2023-05-14,COS,mid,Footwear,99.72,22.9,3194,159
+2023-05-14,H&M,mass,Accessories,18.41,52.3,8829,783
+2023-05-14,Mango,mid,Footwear,94.69,21.2,7239,291
+2023-05-20,H&M,mass,Knitwear,79.64,39.6,10450,413
+2023-05-20,Zara,mass,Denim,102.26,16.3,10303,536
+2023-05-20,COS,mid,Footwear,133.39,23.9,2188,159
+2023-05-20,Mango,mid,Bags,61.14,23.0,3490,419
+2023-05-27,COS,mid,Suits,104.95,5.8,3749,224
+2023-05-27,H&M,mass,Footwear,22.27,33.3,10219,482
+2023-05-27,Mango,mid,Suits,144.25,18.9,6148,230
+2023-05-27,Balenciaga,luxury,Suits,2070.89,2.2,923,9
+2023-05-27,Bottega Veneta,luxury,Dresses,2796.72,1.2,348,14
+2023-05-27,Prada,luxury,Footwear,2337.37,1.5,999,26
+2023-05-27,Acne Studios,premium,Suits,901.43,6.2,2118,89
+2023-05-27,Stone Island,premium,Dresses,877.35,4.8,2067,61
+2023-05-27,Zara,mass,Footwear,35.68,21.1,8691,79
+2023-06-02,Mango,mid,Footwear,130.0,28.0,5529,504
+2023-06-02,Zara,mass,Bags,109.33,45.4,6611,489
+2023-06-02,COS,mid,Bags,244.02,8.2,3074,175
+2023-06-02,H&M,mass,Accessories,63.27,46.8,12061,563
+2023-06-08,Zara,mass,Dresses,38.58,34.0,12181,358
+2023-06-08,Mango,mid,Bags,82.74,29.9,3280,368
+2023-06-08,COS,mid,Bags,74.36,14.6,4109,176
+2023-06-08,H&M,mass,Bags,21.12,20.4,6762,649
+2023-06-08,Stone Island,premium,Knitwear,788.65,3.0,1788,49
+2023-06-08,Acne Studios,premium,Suits,364.1,8.4,2099,54
+2023-06-14,Mango,mid,Suits,133.1,27.1,5975,260
+2023-06-14,Balenciaga,luxury,Footwear,2710.95,1.6,1440,17
+2023-06-14,COS,mid,Knitwear,178.49,10.7,2417,217
+2023-06-14,Bottega Veneta,luxury,Knitwear,4675.11,0.9,272,12
+2023-06-14,H&M,mass,Denim,52.36,44.6,12046,612
+2023-06-14,Prada,luxury,Denim,2235.29,2.3,1145,10
+2023-06-14,Zara,mass,Dresses,103.08,30.0,7520,469
+2023-06-20,H&M,mass,Suits,32.13,19.4,9326,421
+2023-06-20,COS,mid,Footwear,62.87,21.2,5055,63
+2023-06-20,Zara,mass,Accessories,33.06,39.3,7507,319
+2023-06-20,Mango,mid,Knitwear,133.9,14.6,5571,96
+2023-06-20,Acne Studios,premium,Outerwear,873.04,9.4,2358,71
+2023-06-20,Stone Island,premium,Knitwear,869.46,7.0,1215,10
+2023-06-26,H&M,mass,Bags,17.3,34.4,7405,183
+2023-06-26,Zara,mass,Footwear,32.93,41.3,9519,679
+2023-06-26,Mango,mid,Bags,161.04,4.5,1949,382
+2023-06-26,COS,mid,Bags,111.51,19.9,5061,181
+2023-07-02,Bottega Veneta,luxury,Suits,3662.2,1.0,591,14
+2023-07-02,Mango,mid,Footwear,166.15,20.6,3869,262
+2023-07-02,Acne Studios,premium,Footwear,634.45,3.9,2803,45
+2023-07-02,Balenciaga,luxury,Accessories,471.52,1.3,849,24
+2023-07-02,Prada,luxury,Accessories,2110.71,3.7,1131,16
+2023-07-02,Stone Island,premium,Suits,342.53,6.2,2057,61
+2023-07-02,H&M,mass,Outerwear,75.31,42.4,10053,143
+2023-07-02,Zara,mass,Denim,61.38,25.0,8717,316
+2023-07-02,COS,mid,Footwear,225.49,13.9,4218,270
+2023-07-08,H&M,mass,Bags,40.26,21.9,8538,737
+2023-07-08,Zara,mass,Suits,34.11,27.5,9554,292
+2023-07-08,Mango,mid,Bags,150.56,25.2,6142,258
+2023-07-08,COS,mid,Accessories,177.87,18.8,3642,161
+2023-07-14,COS,mid,Denim,160.51,13.3,2054,157
+2023-07-14,Mango,mid,Accessories,136.82,28.8,4521,361
+2023-07-14,Acne Studios,premium,Bags,811.23,8.9,2582,34
+2023-07-14,Stone Island,premium,Denim,317.64,7.7,1551,53
+2023-07-14,Zara,mass,Knitwear,90.12,32.8,8961,188
+2023-07-14,H&M,mass,Knitwear,45.02,30.8,12182,190
+2023-07-20,Bottega Veneta,luxury,Suits,799.39,0.9,1051,13
+2023-07-20,Zara,mass,Outerwear,101.07,19.7,9308,433
+2023-07-20,Balenciaga,luxury,Knitwear,1209.47,1.1,505,11
+2023-07-20,Mango,mid,Accessories,52.42,19.0,5918,493
+2023-07-20,Prada,luxury,Bags,927.05,5.6,764,8
+2023-07-20,COS,mid,Bags,206.39,17.6,4549,99
+2023-07-20,H&M,mass,Denim,55.86,25.6,11472,805
+2023-07-26,H&M,mass,Bags,65.78,36.5,6415,590
+2023-07-26,COS,mid,Outerwear,230.89,10.5,3746,184
+2023-07-26,Stone Island,premium,Bags,235.02,5.5,1404,74
+2023-07-26,Acne Studios,premium,Denim,821.89,5.3,2809,88
+2023-07-26,Mango,mid,Knitwear,50.3,7.5,4884,107
+2023-07-26,Zara,mass,Knitwear,30.09,32.6,8878,814
+2023-08-01,COS,mid,Denim,127.66,16.0,3410,61
+2023-08-01,Mango,mid,Denim,73.47,28.0,6830,479
+2023-08-01,Zara,mass,Denim,81.63,32.0,14232,303
+2023-08-01,H&M,mass,Knitwear,46.53,28.7,9294,448
+2023-08-08,H&M,mass,Knitwear,43.37,7.0,8575,288
+2023-08-08,Balenciaga,luxury,Accessories,2567.21,2.0,1412,15
+2023-08-08,COS,mid,Bags,176.93,15.1,3810,264
+2023-08-08,Zara,mass,Denim,72.14,26.9,11234,188
+2023-08-08,Acne Studios,premium,Bags,800.26,5.0,1387,53
+2023-08-08,Prada,luxury,Denim,2095.0,1.1,940,18
+2023-08-08,Mango,mid,Denim,147.78,27.7,4336,297
+2023-08-08,Stone Island,premium,Outerwear,417.85,5.0,1756,60
+2023-08-08,Bottega Veneta,luxury,Knitwear,2542.24,1.8,785,15
+2023-08-14,H&M,mass,Denim,39.72,35.6,4997,761
+2023-08-14,Mango,mid,Footwear,160.72,18.4,5460,418
+2023-08-14,COS,mid,Outerwear,94.97,21.8,3337,181
+2023-08-14,Zara,mass,Dresses,38.42,35.7,3331,343
+2023-08-20,Mango,mid,Dresses,43.83,24.7,7167,317
+2023-08-20,Zara,mass,Knitwear,72.09,9.3,9674,528
+2023-08-20,COS,mid,Outerwear,87.69,16.9,4559,119
+2023-08-20,H&M,mass,Bags,65.42,14.6,7391,97
+2023-08-20,Stone Island,premium,Outerwear,288.8,9.8,701,85
+2023-08-20,Acne Studios,premium,Suits,342.96,5.8,2890,45
+2023-08-26,Balenciaga,luxury,Accessories,2754.71,1.8,1061,19
+2023-08-26,COS,mid,Bags,95.91,10.4,3836,118
+2023-08-26,Prada,luxury,Bags,1279.88,2.8,1081,19
+2023-08-26,Mango,mid,Denim,139.88,26.9,5650,400
+2023-08-26,Zara,mass,Dresses,36.25,37.5,5385,740
+2023-08-26,H&M,mass,Bags,69.15,34.8,4389,437
+2023-08-26,Bottega Veneta,luxury,Knitwear,2331.98,0.4,604,15
+2023-09-01,H&M,mass,Footwear,53.93,22.6,9252,698
+2023-09-01,Acne Studios,premium,Suits,752.26,6.7,1470,31
+2023-09-01,Mango,mid,Footwear,98.95,8.1,4282,453
+2023-09-01,COS,mid,Denim,175.31,23.5,5050,248
+2023-09-01,Zara,mass,Dresses,99.98,27.3,8035,482
+2023-09-01,Stone Island,premium,Accessories,674.14,2.6,1589,43
+2023-09-07,H&M,mass,Accessories,44.53,45.7,8930,613
+2023-09-07,COS,mid,Suits,190.4,17.4,4001,212
+2023-09-07,Zara,mass,Suits,53.84,17.2,8465,640
+2023-09-07,Mango,mid,Knitwear,109.36,19.3,5143,395
+2023-09-13,Balenciaga,luxury,Outerwear,1148.21,1.4,948,18
+2023-09-13,Mango,mid,Dresses,109.99,31.4,8088,174
+2023-09-13,H&M,mass,Footwear,51.83,28.6,8927,458
+2023-09-13,Acne Studios,premium,Knitwear,772.34,8.8,2289,0
+2023-09-13,Bottega Veneta,luxury,Accessories,1424.57,1.6,713,16
+2023-09-13,COS,mid,Knitwear,86.29,22.4,4693,174
+2023-09-13,Zara,mass,Bags,56.68,26.9,8618,476
+2023-09-13,Prada,luxury,Suits,973.09,2.1,892,24
+2023-09-13,Stone Island,premium,Outerwear,292.29,3.9,2737,0
+2023-09-19,H&M,mass,Bags,16.97,25.8,9743,536
+2023-09-19,Mango,mid,Dresses,98.32,28.0,4976,194
+2023-09-19,COS,mid,Outerwear,64.25,24.0,4696,197
+2023-09-19,Zara,mass,Outerwear,105.58,31.0,8776,440
+2023-09-25,Stone Island,premium,Bags,873.47,4.0,2507,33
+2023-09-25,H&M,mass,Suits,15.8,30.5,5621,487
+2023-09-25,Acne Studios,premium,Outerwear,327.94,13.8,1988,96
+2023-09-25,Mango,mid,Accessories,95.28,25.3,5585,454
+2023-09-25,COS,mid,Bags,150.52,6.0,4243,216
+2023-09-25,Zara,mass,Knitwear,86.29,24.9,4687,203
+2023-10-01,Prada,luxury,Bags,1596.24,5.2,1168,24
+2023-10-01,Balenciaga,luxury,Dresses,1984.14,2.2,1171,33
+2023-10-01,Mango,mid,Suits,99.35,26.7,4392,310
+2023-10-01,H&M,mass,Bags,47.53,37.0,10189,596
+2023-10-01,Bottega Veneta,luxury,Denim,1165.51,0.8,690,9
+2023-10-01,Zara,mass,Bags,79.58,33.2,4855,647
+2023-10-01,COS,mid,Suits,167.23,13.6,3656,258
+2023-10-07,Stone Island,premium,Accessories,736.24,2.1,1272,70
+2023-10-07,Mango,mid,Dresses,67.76,18.6,1921,264
+2023-10-07,H&M,mass,Outerwear,44.0,8.5,14922,348
+2023-10-07,Acne Studios,premium,Footwear,541.7,10.3,1608,94
+2023-10-07,Zara,mass,Accessories,32.07,30.4,13991,452
+2023-10-07,COS,mid,Suits,161.07,19.4,2761,61
+2023-10-13,COS,mid,Suits,164.31,4.3,3295,220
+2023-10-13,Zara,mass,Knitwear,94.95,43.2,14027,946
+2023-10-13,Mango,mid,Outerwear,60.44,6.1,3019,374
+2023-10-13,H&M,mass,Knitwear,15.46,36.5,10643,314
+2023-10-20,Bottega Veneta,luxury,Knitwear,3893.25,0.8,375,11
+2023-10-20,Mango,mid,Footwear,61.81,20.4,5379,410
+2023-10-20,Balenciaga,luxury,Bags,636.41,1.9,1184,36
+2023-10-20,Zara,mass,Bags,97.03,18.0,8089,683
+2023-10-20,Acne Studios,premium,Denim,431.63,7.2,2627,31
+2023-10-20,H&M,mass,Dresses,27.01,35.1,6530,745
+2023-10-20,Stone Island,premium,Accessories,325.48,3.4,2116,82
+2023-10-20,COS,mid,Accessories,129.34,11.4,3927,215
+2023-10-20,Prada,luxury,Accessories,1047.74,4.0,959,27
+2023-10-26,Zara,mass,Dresses,40.53,36.6,11476,138
+2023-10-26,COS,mid,Denim,71.71,14.9,3362,257
+2023-10-26,H&M,mass,Bags,25.35,30.2,10091,627
+2023-10-26,Mango,mid,Dresses,107.61,17.6,2444,302
+2023-11-01,Acne Studios,premium,Bags,313.42,10.6,1887,32
+2023-11-01,Stone Island,premium,Dresses,794.79,6.2,2234,55
+2023-11-01,Zara,mass,Denim,58.53,36.7,8430,467
+2023-11-01,Mango,mid,Dresses,160.22,16.0,5068,189
+2023-11-01,H&M,mass,Outerwear,80.7,31.7,12745,723
+2023-11-01,COS,mid,Outerwear,173.41,11.3,3364,200
+2023-11-07,Mango,mid,Outerwear,83.03,24.1,7051,291
+2023-11-07,Balenciaga,luxury,Footwear,2842.51,2.0,1057,24
+2023-11-07,Bottega Veneta,luxury,Denim,3032.42,0.8,318,15
+2023-11-07,H&M,mass,Outerwear,54.33,35.4,10646,769
+2023-11-07,Prada,luxury,Knitwear,1735.29,3.4,996,19
+2023-11-07,Zara,mass,Suits,93.48,6.7,12936,202
+2023-11-07,COS,mid,Bags,213.87,9.5,4577,227
+2023-11-13,H&M,mass,Accessories,29.31,19.8,11878,369
+2023-11-13,COS,mid,Suits,76.12,9.7,2654,171
+2023-11-13,Stone Island,premium,Denim,634.47,6.3,2752,39
+2023-11-13,Mango,mid,Dresses,102.55,18.9,4356,135
+2023-11-13,Acne Studios,premium,Outerwear,470.91,8.6,3367,54
+2023-11-13,Zara,mass,Outerwear,100.51,27.9,10816,386
+2023-11-19,H&M,mass,Denim,60.48,35.3,7914,594
+2023-11-19,Mango,mid,Suits,91.69,7.7,5792,346
+2023-11-19,COS,mid,Knitwear,152.05,6.3,2388,80
+2023-11-19,Zara,mass,Bags,111.02,11.7,3516,419
+2023-11-25,Bottega Veneta,luxury,Bags,1997.72,0.9,536,13
+2023-11-25,Stone Island,premium,Footwear,728.07,2.0,1726,56
+2023-11-25,Prada,luxury,Suits,2123.61,2.4,696,13
+2023-11-25,Acne Studios,premium,Dresses,385.36,2.8,1334,99
+2023-11-25,COS,mid,Knitwear,204.38,11.5,5076,92
+2023-11-25,Balenciaga,luxury,Knitwear,1191.26,1.4,629,30
+2023-11-25,Zara,mass,Denim,80.06,26.8,8598,249
+2023-11-25,Mango,mid,Outerwear,117.6,29.1,4531,305
+2023-11-25,H&M,mass,Bags,75.49,35.8,11425,642
+2023-12-01,H&M,mass,Denim,45.31,36.0,10852,277
+2023-12-01,COS,mid,Dresses,156.07,7.8,3669,111
+2023-12-01,Mango,mid,Accessories,136.12,17.3,4960,189
+2023-12-01,Zara,mass,Knitwear,57.84,32.8,8633,594
+2023-12-07,H&M,mass,Suits,75.59,40.1,9558,790
+2023-12-07,Mango,mid,Bags,103.87,15.2,4902,460
+2023-12-07,Acne Studios,premium,Knitwear,315.08,8.3,1572,49
+2023-12-07,Stone Island,premium,Dresses,356.72,9.5,1567,42
+2023-12-07,COS,mid,Suits,165.14,7.6,3948,192
+2023-12-07,Zara,mass,Bags,88.42,23.6,7582,297
+2023-12-13,Prada,luxury,Knitwear,1488.6,2.2,1484,27
+2023-12-13,Zara,mass,Footwear,33.43,22.5,8525,260
+2023-12-13,Balenciaga,luxury,Suits,931.68,0.4,818,26
+2023-12-13,Mango,mid,Dresses,49.94,18.2,5031,217
+2023-12-13,H&M,mass,Dresses,24.02,29.1,7668,531
+2023-12-13,COS,mid,Knitwear,219.2,19.4,4412,204
+2023-12-13,Bottega Veneta,luxury,Accessories,4858.35,0.9,1043,15
+2023-12-19,Mango,mid,Dresses,171.84,31.4,7189,421
+2023-12-19,Zara,mass,Denim,44.6,28.6,2979,417
+2023-12-19,Acne Studios,premium,Footwear,713.1,10.0,2597,60
+2023-12-19,COS,mid,Outerwear,143.45,9.2,4343,102
+2023-12-19,H&M,mass,Outerwear,39.34,17.7,4229,347
+2023-12-19,Stone Island,premium,Denim,298.47,5.1,2045,31
+2023-12-25,Mango,mid,Footwear,41.42,8.6,6490,316
+2023-12-25,COS,mid,Denim,191.85,17.8,3459,146
+2023-12-25,Zara,mass,Accessories,100.94,28.4,7019,470
+2023-12-25,H&M,mass,Knitwear,48.65,49.4,6583,335
+2024-01-01,Stone Island,premium,Denim,755.45,6.2,1210,86
+2024-01-01,Balenciaga,luxury,Knitwear,1418.1,3.0,1118,37
+2024-01-01,H&M,mass,Knitwear,33.97,33.9,6442,750
+2024-01-01,Prada,luxury,Denim,1947.06,2.2,964,7
+2024-01-01,COS,mid,Denim,96.89,15.6,5925,147
+2024-01-01,Zara,mass,Denim,114.47,36.3,7224,311
+2024-01-01,Mango,mid,Suits,133.31,24.9,6380,296
+2024-01-01,Bottega Veneta,luxury,Dresses,2117.74,0.7,1159,19
+2024-01-01,Acne Studios,premium,Knitwear,821.17,13.3,2774,66
+2024-01-07,Mango,mid,Footwear,63.49,16.3,5336,266
+2024-01-07,H&M,mass,Denim,52.75,49.2,10380,600
+2024-01-07,Zara,mass,Outerwear,47.58,33.7,8107,48
+2024-01-07,COS,mid,Bags,134.95,17.2,3690,146
+2024-01-13,Mango,mid,Bags,86.18,42.6,4632,92
+2024-01-13,Stone Island,premium,Denim,492.33,5.0,2455,19
+2024-01-13,Zara,mass,Accessories,88.76,21.9,3221,578
+2024-01-13,Acne Studios,premium,Suits,454.48,10.4,2159,58
+2024-01-13,H&M,mass,Outerwear,57.17,26.9,8038,292
+2024-01-13,COS,mid,Knitwear,168.17,7.6,4622,156
+2024-01-19,Mango,mid,Dresses,150.61,27.6,6904,338
+2024-01-19,Zara,mass,Suits,116.65,18.3,16664,623
+2024-01-19,COS,mid,Footwear,110.77,11.9,5104,299
+2024-01-19,Balenciaga,luxury,Footwear,975.82,2.9,830,23
+2024-01-19,Prada,luxury,Footwear,1506.82,3.1,1245,15
+2024-01-19,Bottega Veneta,luxury,Bags,2103.1,1.0,817,11
+2024-01-19,H&M,mass,Accessories,47.61,14.8,10480,1026
+2024-01-25,Stone Island,premium,Knitwear,1074.04,5.6,2668,33
+2024-01-25,Mango,mid,Suits,145.17,36.2,4230,240
+2024-01-25,COS,mid,Knitwear,147.34,22.0,1284,235
+2024-01-25,Zara,mass,Outerwear,37.29,42.9,2551,389
+2024-01-25,H&M,mass,Denim,64.23,39.6,9436,477
+2024-01-25,Acne Studios,premium,Knitwear,640.03,5.1,2176,59
+2024-01-31,Mango,mid,Outerwear,159.49,13.6,7567,262
+2024-01-31,H&M,mass,Dresses,89.6,36.4,6328,471
+2024-01-31,COS,mid,Dresses,98.18,20.5,937,166
+2024-01-31,Zara,mass,Knitwear,64.49,19.1,7169,254
+2024-02-06,Stone Island,premium,Dresses,877.42,7.4,1157,46
+2024-02-06,Acne Studios,premium,Denim,791.74,6.1,2289,51
+2024-02-06,Balenciaga,luxury,Outerwear,1676.73,1.6,1082,21
+2024-02-06,Prada,luxury,Dresses,706.73,4.4,1230,17
+2024-02-06,Bottega Veneta,luxury,Suits,1143.82,1.3,702,16
+2024-02-06,COS,mid,Footwear,248.82,17.9,6473,182
+2024-02-06,Zara,mass,Accessories,40.16,30.1,11143,613
+2024-02-06,H&M,mass,Denim,56.79,22.2,5791,727
+2024-02-06,Mango,mid,Dresses,171.26,8.0,4315,84
+2024-02-12,Zara,mass,Bags,79.87,34.4,9021,291
+2024-02-12,Mango,mid,Accessories,137.05,31.0,7008,416
+2024-02-12,COS,mid,Dresses,90.82,10.2,2924,139
+2024-02-12,H&M,mass,Outerwear,61.2,25.1,10246,209
+2024-02-18,Mango,mid,Dresses,102.04,20.0,3505,182
+2024-02-18,COS,mid,Suits,211.39,12.5,2481,157
+2024-02-18,Stone Island,premium,Footwear,934.45,1.5,2397,41
+2024-02-18,Acne Studios,premium,Suits,632.11,3.1,2626,54
+2024-02-18,H&M,mass,Bags,75.85,25.2,4386,502
+2024-02-18,Zara,mass,Footwear,89.14,23.7,12860,370
+2024-02-24,H&M,mass,Accessories,72.95,30.2,8348,257
+2024-02-24,COS,mid,Suits,172.75,15.9,3605,162
+2024-02-24,Balenciaga,luxury,Outerwear,680.43,2.3,982,11
+2024-02-24,Bottega Veneta,luxury,Dresses,2041.07,1.8,904,13
+2024-02-24,Mango,mid,Denim,48.09,18.7,7445,447
+2024-02-24,Zara,mass,Outerwear,65.68,21.4,11190,757
+2024-02-24,Prada,luxury,Accessories,2469.82,4.0,1251,26
+2024-03-01,Mango,mid,Suits,98.21,20.8,4289,415
+2024-03-01,COS,mid,Bags,235.9,14.8,3076,296
+2024-03-01,H&M,mass,Outerwear,76.36,33.8,5911,814
+2024-03-01,Acne Studios,premium,Bags,496.45,9.3,1969,97
+2024-03-01,Zara,mass,Footwear,65.89,28.3,9156,375
+2024-03-01,Stone Island,premium,Suits,1009.73,4.7,1352,72
+2024-03-07,H&M,mass,Accessories,63.02,31.2,8399,442
+2024-03-07,Mango,mid,Denim,139.79,12.9,3478,224
+2024-03-07,COS,mid,Dresses,213.74,20.0,4269,278
+2024-03-07,Zara,mass,Knitwear,44.26,25.7,7174,354
+2024-03-14,Zara,mass,Knitwear,47.85,19.9,7446,16
+2024-03-14,Stone Island,premium,Denim,923.23,7.5,1607,5
+2024-03-14,Prada,luxury,Knitwear,3698.29,3.7,813,16
+2024-03-14,Bottega Veneta,luxury,Knitwear,3526.56,0.7,716,18
+2024-03-14,COS,mid,Bags,245.13,16.9,4336,32
+2024-03-14,Acne Studios,premium,Bags,401.59,4.0,2674,15
+2024-03-14,Mango,mid,Outerwear,199.72,36.6,4685,371
+2024-03-14,Balenciaga,luxury,Accessories,3426.09,2.3,933,33
+2024-03-14,H&M,mass,Footwear,96.72,45.5,9007,472
+2024-03-20,H&M,mass,Footwear,34.61,36.5,4829,887
+2024-03-20,COS,mid,Outerwear,235.64,14.0,2447,153
+2024-03-20,Mango,mid,Dresses,49.12,13.2,6259,291
+2024-03-20,Zara,mass,Suits,132.53,34.7,8229,284
+2024-03-26,H&M,mass,Knitwear,87.35,28.9,9871,682
+2024-03-26,COS,mid,Knitwear,249.14,14.5,5119,154
+2024-03-26,Acne Studios,premium,Dresses,869.66,10.9,2182,85
+2024-03-26,Mango,mid,Outerwear,105.04,13.5,4844,89
+2024-03-26,Zara,mass,Knitwear,131.15,30.3,9539,315
+2024-03-26,Stone Island,premium,Footwear,1169.86,2.9,1642,42
+2024-04-01,COS,mid,Footwear,234.77,11.3,3905,170
+2024-04-01,Balenciaga,luxury,Footwear,1573.09,1.6,726,26
+2024-04-01,Zara,mass,Denim,97.72,22.8,9097,563
+2024-04-01,Prada,luxury,Dresses,1368.74,3.5,1465,18
+2024-04-01,Mango,mid,Knitwear,183.26,19.3,6497,253
+2024-04-01,Bottega Veneta,luxury,Knitwear,1252.74,0.4,806,13
+2024-04-01,H&M,mass,Accessories,39.31,24.2,7425,785
+2024-04-07,Mango,mid,Dresses,137.34,10.1,3093,350
+2024-04-07,Stone Island,premium,Suits,824.48,4.8,2131,45
+2024-04-07,Zara,mass,Denim,87.54,37.1,6904,342
+2024-04-07,COS,mid,Footwear,80.28,13.6,5027,198
+2024-04-07,Acne Studios,premium,Suits,491.88,11.2,1902,32
+2024-04-07,H&M,mass,Dresses,71.83,34.7,6288,984
+2024-04-13,COS,mid,Bags,80.2,15.2,3264,180
+2024-04-13,H&M,mass,Denim,30.47,18.1,9603,615
+2024-04-13,Mango,mid,Denim,67.98,6.3,8116,541
+2024-04-13,Zara,mass,Suits,72.21,18.2,4699,445
+2024-04-19,Zara,mass,Denim,39.64,13.1,10886,246
+2024-04-19,Bottega Veneta,luxury,Footwear,3552.2,1.1,497,9
+2024-04-19,H&M,mass,Footwear,34.5,45.7,11921,217
+2024-04-19,Balenciaga,luxury,Denim,987.19,2.2,1399,11
+2024-04-19,Mango,mid,Suits,161.91,20.3,7330,172
+2024-04-19,Acne Studios,premium,Suits,286.23,6.2,1242,0
+2024-04-19,Prada,luxury,Outerwear,1427.7,3.8,1124,12
+2024-04-19,COS,mid,Knitwear,144.99,13.5,5491,97
+2024-04-19,Stone Island,premium,Bags,750.71,4.1,2200,30
+2024-04-25,COS,mid,Denim,139.76,11.4,3246,154
+2024-04-25,H&M,mass,Denim,48.92,35.0,7918,1057
+2024-04-25,Mango,mid,Denim,74.24,15.3,5154,238
+2024-04-25,Zara,mass,Bags,78.06,30.6,7192,445
+2024-05-01,Mango,mid,Outerwear,82.5,22.5,6188,399
+2024-05-01,H&M,mass,Denim,94.43,36.6,6320,238
+2024-05-01,Stone Island,premium,Suits,1163.97,1.4,1548,31
+2024-05-01,Zara,mass,Dresses,60.4,22.1,10795,623
+2024-05-01,COS,mid,Footwear,138.03,24.2,3637,324
+2024-05-01,Acne Studios,premium,Footwear,835.95,6.4,1387,66
+2024-05-07,COS,mid,Denim,65.28,20.1,4703,93
+2024-05-07,H&M,mass,Dresses,72.95,10.6,9461,863
+2024-05-07,Zara,mass,Footwear,86.48,35.6,2556,303
+2024-05-07,Bottega Veneta,luxury,Dresses,4765.04,1.5,867,13
+2024-05-07,Balenciaga,luxury,Footwear,2349.22,1.2,795,18
+2024-05-07,Mango,mid,Bags,63.06,7.9,8655,188
+2024-05-07,Prada,luxury,Bags,1280.59,1.2,921,19
+2024-05-13,Mango,mid,Dresses,114.95,24.2,6824,511
+2024-05-13,Acne Studios,premium,Suits,497.38,9.3,1012,47
+2024-05-13,Zara,mass,Footwear,61.63,29.7,9090,519
+2024-05-13,H&M,mass,Outerwear,37.7,19.7,6467,412
+2024-05-13,Stone Island,premium,Bags,1060.83,4.6,917,22
+2024-05-13,COS,mid,Knitwear,161.08,16.4,5686,256
+2024-05-19,COS,mid,Denim,215.0,17.2,4058,257
+2024-05-19,H&M,mass,Denim,57.17,29.8,8681,214
+2024-05-19,Mango,mid,Accessories,72.27,30.7,4697,280
+2024-05-19,Zara,mass,Bags,111.27,43.5,9725,479
+2024-05-26,Balenciaga,luxury,Knitwear,2237.09,1.7,1505,19
+2024-05-26,Mango,mid,Footwear,112.97,10.3,5800,321
+2024-05-26,Zara,mass,Dresses,46.8,24.9,8053,529
+2024-05-26,Prada,luxury,Knitwear,3508.79,4.1,723,23
+2024-05-26,Stone Island,premium,Outerwear,859.38,8.5,1496,68
+2024-05-26,H&M,mass,Accessories,85.87,37.2,13092,292
+2024-05-26,Bottega Veneta,luxury,Suits,3623.85,0.9,548,15
+2024-05-26,COS,mid,Outerwear,91.86,20.6,5704,120
+2024-05-26,Acne Studios,premium,Denim,903.96,8.9,3539,55
+2024-06-01,Mango,mid,Suits,161.8,35.6,5906,322
+2024-06-01,Zara,mass,Accessories,74.69,38.1,11091,383
+2024-06-01,COS,mid,Dresses,97.05,17.8,4303,196
+2024-06-01,H&M,mass,Dresses,65.21,18.2,12053,617
+2024-06-07,Mango,mid,Accessories,57.47,16.9,6789,278
+2024-06-07,COS,mid,Suits,232.56,17.8,5609,217
+2024-06-07,Zara,mass,Suits,62.28,25.5,12189,324
+2024-06-07,H&M,mass,Footwear,49.89,33.1,6548,330
+2024-06-07,Acne Studios,premium,Dresses,485.42,6.6,2547,34
+2024-06-07,Stone Island,premium,Suits,1061.38,5.9,1897,26
+2024-06-13,COS,mid,Suits,169.97,16.6,2790,192
+2024-06-13,Prada,luxury,Suits,3400.35,4.1,647,16
+2024-06-13,H&M,mass,Bags,55.19,39.0,7883,348
+2024-06-13,Mango,mid,Accessories,177.34,13.0,7185,286
+2024-06-13,Balenciaga,luxury,Footwear,1141.2,1.8,1439,10
+2024-06-13,Zara,mass,Suits,53.63,6.1,8921,720
+2024-06-13,Bottega Veneta,luxury,Footwear,2064.06,1.4,830,8
+2024-06-19,H&M,mass,Denim,71.71,46.7,5304,423
+2024-06-19,Mango,mid,Dresses,122.42,10.8,4116,364
+2024-06-19,Zara,mass,Knitwear,47.06,25.7,10976,588
+2024-06-19,COS,mid,Bags,150.05,9.8,5032,126
+2024-06-19,Acne Studios,premium,Footwear,879.81,12.8,2578,69
+2024-06-19,Stone Island,premium,Bags,761.54,1.9,2791,33
+2024-06-25,Zara,mass,Footwear,84.3,28.9,5109,630
+2024-06-25,COS,mid,Outerwear,105.89,9.7,3547,77
+2024-06-25,H&M,mass,Knitwear,26.43,16.2,10987,561
+2024-06-25,Mango,mid,Bags,94.12,16.4,2100,643
+2024-07-01,Prada,luxury,Accessories,2395.08,3.6,1351,18
+2024-07-01,COS,mid,Footwear,218.54,7.8,4006,181
+2024-07-01,Balenciaga,luxury,Footwear,1995.2,1.3,1580,18
+2024-07-01,Zara,mass,Footwear,35.94,33.0,12063,601
+2024-07-01,H&M,mass,Dresses,50.83,23.6,8678,425
+2024-07-01,Bottega Veneta,luxury,Dresses,2623.98,1.2,432,11
+2024-07-01,Mango,mid,Dresses,113.57,31.2,4908,339
+2024-07-01,Stone Island,premium,Denim,548.0,4.4,2231,35
+2024-07-01,Acne Studios,premium,Denim,264.56,6.0,2652,59
+2024-07-07,H&M,mass,Outerwear,72.34,36.1,9810,728
+2024-07-07,Zara,mass,Knitwear,93.92,28.8,7713,296
+2024-07-07,COS,mid,Bags,124.77,12.5,4554,233
+2024-07-07,Mango,mid,Bags,163.42,33.5,5127,358
+2024-07-13,Mango,mid,Knitwear,149.98,31.0,5118,277
+2024-07-13,Stone Island,premium,Knitwear,401.86,5.1,1555,68
+2024-07-13,Acne Studios,premium,Knitwear,623.45,7.4,1834,8
+2024-07-13,Zara,mass,Accessories,45.69,42.8,9912,494
+2024-07-13,H&M,mass,Suits,16.65,20.0,6073,389
+2024-07-13,COS,mid,Bags,198.61,19.9,2720,173
+2024-07-19,Bottega Veneta,luxury,Accessories,2601.86,0.9,629,10
+2024-07-19,Mango,mid,Suits,104.77,29.7,6461,314
+2024-07-19,H&M,mass,Footwear,80.16,29.3,3861,637
+2024-07-19,Zara,mass,Outerwear,96.84,36.1,8201,274
+2024-07-19,Prada,luxury,Bags,1415.03,1.5,1426,11
+2024-07-19,Balenciaga,luxury,Footwear,1660.43,2.4,943,26
+2024-07-19,COS,mid,Suits,170.06,14.7,2634,110
+2024-07-25,H&M,mass,Footwear,42.09,56.1,5512,915
+2024-07-25,Acne Studios,premium,Bags,736.54,11.2,2531,82
+2024-07-25,Zara,mass,Footwear,94.7,23.8,7483,601
+2024-07-25,Mango,mid,Outerwear,40.12,37.1,5063,519
+2024-07-25,COS,mid,Knitwear,90.5,9.7,4774,69
+2024-07-25,Stone Island,premium,Suits,696.01,5.4,2574,38
+2024-07-31,H&M,mass,Suits,49.14,32.4,8354,513
+2024-07-31,Mango,mid,Outerwear,55.29,30.5,3926,138
+2024-07-31,Zara,mass,Footwear,80.75,37.5,9949,754
+2024-07-31,COS,mid,Footwear,174.63,18.2,4606,207
+2024-08-07,H&M,mass,Accessories,39.02,38.4,9568,430
+2024-08-07,Balenciaga,luxury,Accessories,713.84,1.8,1381,12
+2024-08-07,COS,mid,Bags,183.3,10.0,5613,138
+2024-08-07,Mango,mid,Accessories,136.76,15.1,4376,233
+2024-08-07,Prada,luxury,Dresses,2474.18,2.5,531,12
+2024-08-07,Zara,mass,Outerwear,43.84,17.6,7589,468
+2024-08-07,Bottega Veneta,luxury,Suits,1482.87,0.9,1019,10
+2024-08-07,Stone Island,premium,Accessories,635.53,5.2,1493,45
+2024-08-07,Acne Studios,premium,Dresses,413.47,6.7,2060,32
+2024-08-13,H&M,mass,Bags,40.52,29.4,9422,350
+2024-08-13,Mango,mid,Footwear,37.64,28.6,6576,350
+2024-08-13,COS,mid,Footwear,97.96,14.7,4377,67
+2024-08-13,Zara,mass,Knitwear,56.53,36.2,10568,430
+2024-08-19,Zara,mass,Outerwear,35.46,29.8,15644,405
+2024-08-19,Stone Island,premium,Bags,449.72,6.4,1902,47
+2024-08-19,COS,mid,Dresses,60.4,8.5,5307,210
+2024-08-19,Acne Studios,premium,Accessories,603.13,3.0,1885,60
+2024-08-19,Mango,mid,Knitwear,128.74,25.2,4520,371
+2024-08-19,H&M,mass,Footwear,36.7,32.6,8568,488
+2024-08-25,Mango,mid,Outerwear,131.95,31.1,5996,413
+2024-08-25,COS,mid,Knitwear,223.37,13.5,4363,187
+2024-08-25,Balenciaga,luxury,Denim,582.9,2.8,656,27
+2024-08-25,Prada,luxury,Accessories,2573.37,2.3,850,23
+2024-08-25,Bottega Veneta,luxury,Dresses,846.44,1.0,986,11
+2024-08-25,H&M,mass,Footwear,71.37,34.2,8113,701
+2024-08-25,Zara,mass,Footwear,96.64,28.5,9184,561
+2024-08-31,Mango,mid,Outerwear,46.96,15.7,5412,109
+2024-08-31,Acne Studios,premium,Bags,427.14,6.9,2022,29
+2024-08-31,H&M,mass,Outerwear,54.18,24.7,9413,19
+2024-08-31,COS,mid,Footwear,96.16,11.3,4125,242
+2024-08-31,Stone Island,premium,Dresses,553.65,3.7,2043,72
+2024-08-31,Zara,mass,Knitwear,81.71,30.1,10035,482
+2024-09-06,H&M,mass,Footwear,22.86,32.7,6750,496
+2024-09-06,COS,mid,Denim,187.67,10.7,2824,152
+2024-09-06,Mango,mid,Footwear,43.33,9.4,4214,259
+2024-09-06,Zara,mass,Outerwear,72.72,16.8,12973,354
+2024-09-12,Zara,mass,Accessories,100.11,27.1,10904,866
+2024-09-12,Mango,mid,Footwear,134.77,22.2,6402,241
+2024-09-12,Acne Studios,premium,Outerwear,717.67,7.2,1253,63
+2024-09-12,COS,mid,Bags,56.55,21.4,3303,51
+2024-09-12,Balenciaga,luxury,Outerwear,1359.05,1.6,1030,13
+2024-09-12,Prada,luxury,Knitwear,2445.26,1.4,602,18
+2024-09-12,Bottega Veneta,luxury,Dresses,3975.84,1.0,530,11
+2024-09-12,Stone Island,premium,Bags,279.98,5.6,3240,41
+2024-09-12,H&M,mass,Dresses,14.9,37.7,8305,167
+2024-09-18,COS,mid,Denim,162.21,18.4,4694,252
+2024-09-18,Zara,mass,Knitwear,55.36,33.1,8512,368
+2024-09-18,Mango,mid,Outerwear,96.88,20.3,6482,398
+2024-09-18,H&M,mass,Accessories,46.61,24.8,5983,505
+2024-09-24,COS,mid,Knitwear,180.26,20.6,6289,229
+2024-09-24,Zara,mass,Footwear,89.12,36.4,3000,402
+2024-09-24,Acne Studios,premium,Bags,485.5,9.0,2085,86
+2024-09-24,Stone Island,premium,Suits,839.83,3.8,2458,59
+2024-09-24,Mango,mid,Denim,41.39,20.8,4348,181
+2024-09-24,H&M,mass,Bags,55.49,38.0,5182,337
+2024-09-30,Prada,luxury,Footwear,806.2,2.2,695,10
+2024-09-30,Balenciaga,luxury,Bags,1171.05,2.0,1223,36
+2024-09-30,Mango,mid,Footwear,69.82,16.1,6751,272
+2024-09-30,Zara,mass,Bags,51.01,34.2,8064,721
+2024-09-30,COS,mid,Outerwear,150.94,16.7,4153,169
+2024-09-30,H&M,mass,Knitwear,17.25,36.7,7686,839
+2024-09-30,Bottega Veneta,luxury,Knitwear,3770.08,1.3,480,19
+2024-10-06,COS,mid,Denim,182.6,24.3,3428,105
+2024-10-06,Stone Island,premium,Bags,254.7,3.6,2195,0
+2024-10-06,H&M,mass,Bags,17.35,25.7,7226,460
+2024-10-06,Zara,mass,Suits,41.52,17.0,8543,439
+2024-10-06,Mango,mid,Denim,76.17,10.1,5252,302
+2024-10-06,Acne Studios,premium,Bags,432.13,12.0,2388,119
+2024-10-12,H&M,mass,Accessories,20.23,24.1,7282,570
+2024-10-12,Mango,mid,Suits,111.55,22.2,7583,147
+2024-10-12,Zara,mass,Footwear,58.06,15.1,8336,558
+2024-10-12,COS,mid,Bags,155.38,12.1,4409,33
+2024-10-19,Zara,mass,Denim,71.83,18.0,10245,306
+2024-10-19,H&M,mass,Dresses,47.68,14.8,10328,637
+2024-10-19,Acne Studios,premium,Suits,604.14,12.6,1923,64
+2024-10-19,Stone Island,premium,Footwear,666.28,5.3,2217,75
+2024-10-19,Bottega Veneta,luxury,Accessories,4247.73,0.7,455,17
+2024-10-19,COS,mid,Bags,89.8,20.9,4617,212
+2024-10-19,Prada,luxury,Suits,2639.48,2.6,1108,14
+2024-10-19,Mango,mid,Knitwear,51.26,22.1,7027,539
+2024-10-19,Balenciaga,luxury,Denim,2587.95,3.1,1915,23
+2024-10-25,Zara,mass,Suits,107.26,26.4,15493,451
+2024-10-25,Mango,mid,Footwear,114.22,12.1,5790,239
+2024-10-25,H&M,mass,Accessories,42.08,57.6,4996,637
+2024-10-25,COS,mid,Suits,62.85,23.4,6220,176
+2024-10-31,COS,mid,Knitwear,169.12,17.9,3810,168
+2024-10-31,Acne Studios,premium,Denim,701.67,8.8,3048,59
+2024-10-31,H&M,mass,Outerwear,38.16,45.5,7456,715
+2024-10-31,Zara,mass,Footwear,28.11,20.3,10652,422
+2024-10-31,Mango,mid,Suits,66.19,28.5,6337,320
+2024-10-31,Stone Island,premium,Dresses,948.01,4.9,1563,41
+2024-11-06,COS,mid,Suits,179.79,8.3,5148,254
+2024-11-06,H&M,mass,Knitwear,14.88,40.5,6851,7
+2024-11-06,Prada,luxury,Outerwear,2445.82,3.4,955,20
+2024-11-06,Bottega Veneta,luxury,Dresses,4421.28,1.3,837,9
+2024-11-06,Balenciaga,luxury,Denim,2796.05,1.7,756,9
+2024-11-06,Mango,mid,Bags,106.05,32.5,6078,237
+2024-11-06,Zara,mass,Suits,40.53,29.5,8852,350
+2024-11-12,Zara,mass,Dresses,73.94,41.6,2157,92
+2024-11-12,COS,mid,Bags,105.57,17.1,2831,91
+2024-11-12,H&M,mass,Bags,15.45,41.7,6338,558
+2024-11-12,Stone Island,premium,Suits,586.44,2.8,2820,51
+2024-11-12,Mango,mid,Accessories,73.32,7.9,5424,331
+2024-11-12,Acne Studios,premium,Suits,471.8,10.1,2115,70
+2024-11-18,Mango,mid,Denim,44.75,14.7,4186,420
+2024-11-18,Zara,mass,Footwear,73.48,15.8,8067,379
+2024-11-18,H&M,mass,Denim,29.27,19.5,8168,654
+2024-11-18,COS,mid,Dresses,182.34,17.0,6262,134
+2024-11-24,Stone Island,premium,Knitwear,956.02,4.0,1212,39
+2024-11-24,Bottega Veneta,luxury,Accessories,3667.78,0.9,580,7
+2024-11-24,Prada,luxury,Accessories,1467.99,5.3,918,14
+2024-11-24,H&M,mass,Bags,21.84,10.0,13028,293
+2024-11-24,COS,mid,Bags,205.95,17.7,5515,222
+2024-11-24,Acne Studios,premium,Suits,506.49,6.7,969,59
+2024-11-24,Mango,mid,Knitwear,37.62,17.2,5495,401
+2024-11-24,Zara,mass,Knitwear,100.46,26.5,10289,581
+2024-11-24,Balenciaga,luxury,Bags,2398.43,2.3,1074,27
+2024-11-30,COS,mid,Suits,199.78,17.6,4049,204
+2024-11-30,H&M,mass,Outerwear,36.99,31.6,7804,885
+2024-11-30,Zara,mass,Knitwear,60.0,15.0,11332,655
+2024-11-30,Mango,mid,Denim,45.85,14.0,6760,197
+2024-12-06,Mango,mid,Bags,84.28,19.9,4261,376
+2024-12-06,H&M,mass,Knitwear,43.19,22.2,2885,595
+2024-12-06,Zara,mass,Dresses,27.57,21.1,7091,458
+2024-12-06,COS,mid,Suits,152.81,9.2,3644,62
+2024-12-06,Acne Studios,premium,Accessories,601.13,7.4,2201,89
+2024-12-06,Stone Island,premium,Footwear,626.19,5.6,2638,71
+2024-12-12,Bottega Veneta,luxury,Bags,4928.38,0.6,996,16
+2024-12-12,Prada,luxury,Footwear,1504.99,3.0,1016,20
+2024-12-12,COS,mid,Knitwear,235.05,17.8,6003,269
+2024-12-12,Mango,mid,Knitwear,83.87,18.2,5885,316
+2024-12-12,H&M,mass,Dresses,86.65,34.3,6648,749
+2024-12-12,Zara,mass,Accessories,41.96,26.7,5834,562
+2024-12-12,Balenciaga,luxury,Denim,2878.42,3.1,613,26
+2024-12-18,Stone Island,premium,Dresses,721.48,4.0,2203,70
+2024-12-18,Acne Studios,premium,Accessories,442.06,6.1,2946,69
+2024-12-18,COS,mid,Outerwear,127.44,10.8,3833,228
+2024-12-18,Mango,mid,Outerwear,100.73,20.3,6657,287
+2024-12-18,H&M,mass,Accessories,66.61,14.1,7264,519
+2024-12-18,Zara,mass,Dresses,34.45,36.0,6555,481
+2024-12-24,COS,mid,Dresses,227.75,16.4,2715,208
+2024-12-24,H&M,mass,Accessories,62.79,42.3,9955,598
+2024-12-24,Zara,mass,Dresses,62.73,30.5,6199,546
+2024-12-24,Mango,mid,Bags,94.27,37.3,7698,518

@@ -1,0 +1,38 @@
+[
+  {
+    "type": "deposit",
+    "amount": 1000.0,
+    "date": "2026-05-16 12:39:12",
+    "note": ""
+  },
+  {
+    "type": "withdraw",
+    "amount": 500.0,
+    "date": "2026-05-16 12:40:56",
+    "note": ""
+  },
+  {
+    "type": "transfer_out",
+    "amount": 100.0,
+    "date": "2026-05-16 12:42:38",
+    "note": "→ sabinka123"
+  },
+  {
+    "type": "transfer_out",
+    "amount": 100.0,
+    "date": "2026-05-18 08:41:05",
+    "note": "→ dosymbek"
+  },
+  {
+    "type": "transfer_out",
+    "amount": 100.0,
+    "date": "2026-05-19 08:42:04",
+    "note": "→ mariya"
+  },
+  {
+    "type": "transfer_in",
+    "amount": 200.0,
+    "date": "2026-05-19 08:56:42",
+    "note": "← mariya"
+  }
+]

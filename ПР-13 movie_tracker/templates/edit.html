@@ -1,0 +1,63 @@
+<!-- templates/edit.html -->
+{% extends 'base.html' %}
+{% block title %}Редактировать — {{ movie.title }}{% endblock %}
+
+{% block content %}
+<h1>✏️ Редактировать фильм</h1>
+
+<div class="form-card">
+  <form method="POST">
+    <div class="form-row">
+      <div class="form-group" style="flex:2">
+        <label for="title">Название *</label>
+        <input type="text" id="title" name="title"
+               value="{{ movie.title }}" required maxlength="200">
+      </div>
+      <div class="form-group">
+        <label for="genre">Жанр</label>
+        <select id="genre" name="genre">
+          {% for key, label in genre_labels.items() %}
+            <option value="{{ key }}" {% if movie.genre == key %}selected{% endif %}>
+              {{ label }}
+            </option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="status">Статус</label>
+        <select id="status" name="status">
+          {% for key, label in status_labels.items() %}
+            <option value="{{ key }}" {% if movie.status == key %}selected{% endif %}>
+              {{ label }}
+            </option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="rating">Рейтинг (1–10)</label>
+        <input type="number" id="rating" name="rating"
+               min="1" max="10"
+               value="{{ movie.rating if movie.rating else '' }}">
+      </div>
+      <div class="form-group">
+        <label for="watched_date">Дата просмотра</label>
+        <input type="date" id="watched_date" name="watched_date"
+               value="{{ movie.watched_date if movie.watched_date else '' }}">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="note">Заметка</label>
+      <textarea id="note" name="note" rows="3">{{ movie.note if movie.note else '' }}</textarea>
+    </div>
+
+    <div style="display:flex; gap:.75rem">
+      <button type="submit" class="btn btn-primary">💾 Сохранить</button>
+      <a href="/" class="btn btn-secondary">Отмена</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

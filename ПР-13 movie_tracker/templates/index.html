@@ -1,0 +1,138 @@
+<!-- templates/index.html -->
+{% extends 'base.html' %}
+{% block title %}{{ app_name }}{% endblock %}
+
+{% block content %}
+<h1>{{ app_name }}</h1>
+
+<!-- Форма добавления фильма -->
+<div class="form-card">
+  <h2>➕ Добавить фильм</h2>
+  <form method="POST">
+    <div class="form-row">
+      <div class="form-group" style="flex:2">
+        <label for="title">Название *</label>
+        <input type="text" id="title" name="title"
+               placeholder="Например: Интерстеллар" required maxlength="200">
+      </div>
+      <div class="form-group">
+        <label for="genre">Жанр</label>
+        <select id="genre" name="genre">
+          {% for key, label in genre_labels.items() %}
+            <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="status">Статус</label>
+        <select id="status" name="status">
+          {% for key, label in status_labels.items() %}
+            <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="rating">Рейтинг (1–10)</label>
+        <input type="number" id="rating" name="rating"
+               min="1" max="10" placeholder="необязательно">
+      </div>
+      <div class="form-group">
+        <label for="watched_date">Дата просмотра</label>
+        <input type="date" id="watched_date" name="watched_date">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="note">Заметка</label>
+      <textarea id="note" name="note" rows="2"
+                placeholder="Впечатления, цитаты, рекомендации..."></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">🎬 Добавить фильм</button>
+  </form>
+</div>
+
+<!-- Фильтр по статусу -->
+<div class="filter-bar">
+  <span class="filter-label">Показать:</span>
+  <a href="/" class="filter-btn {% if not request.args.get('filter') %}active{% endif %}">
+    Все ({{ movies | length }})
+  </a>
+  <a href="/?filter=queue"
+     class="filter-btn {% if request.args.get('filter') == 'queue' %}active{% endif %}">
+    📋 В очереди
+  </a>
+  <a href="/?filter=watching"
+     class="filter-btn {% if request.args.get('filter') == 'watching' %}active{% endif %}">
+    ▶️ Смотрю
+  </a>
+  <a href="/?filter=watched"
+     class="filter-btn {% if request.args.get('filter') == 'watched' %}active{% endif %}">
+    ✅ Просмотрено
+  </a>
+</div>
+
+<!-- Список фильмов -->
+{% set filter_val = request.args.get('filter') %}
+{% set filtered = movies if not filter_val else movies | selectattr('status', 'equalto', filter_val) | list %}
+
+{% if filtered %}
+  <p class="item-meta" style="margin-bottom:.75rem">
+    Найдено фильмов: <strong>{{ filtered | length }}</strong>
+  </p>
+
+  {% for movie in filtered %}
+    <div class="movie-card status-{{ movie.status }}">
+      <div class="movie-info">
+
+        <div class="movie-header">
+          <span class="movie-title">{{ movie.title }}</span>
+          {% if movie.rating %}
+            <span class="star-rating">
+              {% for i in range(1, 11) %}
+                <span class="star {% if i <= movie.rating %}filled{% endif %}">★</span>
+              {% endfor %}
+              <span class="rating-num">{{ movie.rating }}/10</span>
+            </span>
+          {% endif %}
+        </div>
+
+        <div class="movie-meta">
+          <span class="badge badge-genre">{{ genre_labels.get(movie.genre, movie.genre) }}</span>
+          <span class="badge badge-{{ movie.status }}">{{ status_labels.get(movie.status, movie.status) }}</span>
+          {% if movie.watched_date %}
+            <span class="meta-item">📅 {{ movie.watched_date }}</span>
+          {% endif %}
+          <span class="meta-item muted">добавлен: {{ movie.created_at[:10] }}</span>
+        </div>
+
+        {% if movie.note %}
+          <div class="movie-note">💬 {{ movie.note }}</div>
+        {% endif %}
+
+      </div>
+
+      <div class="movie-actions">
+        <a href="/toggle/{{ movie.id }}" class="btn btn-secondary btn-sm" title="Сменить статус">
+          {% if movie.status == 'queue' %}▶️{% elif movie.status == 'watching' %}✅{% else %}🔄{% endif %}
+        </a>
+        <a href="/edit/{{ movie.id }}" class="btn btn-edit btn-sm" title="Редактировать">✏️</a>
+        <a href="/delete/{{ movie.id }}" class="btn btn-danger btn-sm" title="Удалить">✕</a>
+      </div>
+    </div>
+  {% endfor %}
+
+{% else %}
+  <p class="empty">
+    {% if filter_val %}
+      Фильмов с таким статусом нет. <a href="/">Показать все</a>
+    {% else %}
+      Список пуст. Добавьте первый фильм! 🎬
+    {% endif %}
+  </p>
+{% endif %}
+
+{% endblock %}

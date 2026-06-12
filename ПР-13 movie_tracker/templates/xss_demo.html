@@ -1,0 +1,48 @@
+<!-- templates/xss_demo.html -->
+{% extends 'base.html' %}
+{% block title %}XSS Демонстрация — {{ app_name }}{% endblock %}
+
+{% block content %}
+<h1>🔒 Демонстрация XSS-защиты</h1>
+<p class="item-meta" style="margin-bottom:1.5rem">
+  Тестовая нагрузка: <code style="background:#f1f5f9;padding:.2rem .5rem;border-radius:4px">
+    &lt;script&gt;alert('XSS атака!')&lt;/script&gt;
+  </code>
+</p>
+
+<h2>❌ Небезопасно: <code>{{ '{{' }} unsafe | safe {{ '}}' }}</code></h2>
+<div class="form-card demo-danger">
+  <p><strong>Рендерит HTML как есть — скрипт выполняется!</strong></p>
+  <div class="demo-output">{{ unsafe | safe }}</div>
+  <p class="item-meta">⚠️ Никогда не используйте <code>| safe</code> с пользовательским вводом!</p>
+</div>
+
+<h2>✅ Безопасно: автоэкранирование Jinja2</h2>
+<div class="form-card demo-safe">
+  <p><strong>Jinja2 экранирует символы автоматически — скрипт отображается как текст:</strong></p>
+  <div class="demo-output">{{ safe_escaped }}</div>
+  <p class="item-meta">✅ Это поведение по умолчанию — без <code>| safe</code></p>
+</div>
+
+<h2>Таблица экранирования</h2>
+<table class="stats-table">
+  <thead>
+    <tr><th>Символ</th><th>До escape()</th><th>После escape()</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Открывающий тег</td><td><code>&lt;</code></td><td><code>&amp;lt;</code></td></tr>
+    <tr><td>Закрывающий тег</td><td><code>&gt;</code></td><td><code>&amp;gt;</code></td></tr>
+    <tr><td>Двойные кавычки</td><td><code>"</code></td><td><code>&amp;quot;</code></td></tr>
+    <tr><td>Амперсанд</td><td><code>&amp;</code></td><td><code>&amp;amp;</code></td></tr>
+    <tr><td>Одинарная кавычка</td><td><code>'</code></td><td><code>&amp;#39;</code></td></tr>
+  </tbody>
+</table>
+
+<div class="form-card" style="margin-top:1.5rem; background:#f8fafc">
+  <h3>💡 Вывод</h3>
+  <p>Flask + Jinja2 защищает от XSS <strong>автоматически</strong>: все переменные
+  <code>{{ '{{ var }}' }}</code> экранируются по умолчанию. Уязвимость возникает
+  только при явном использовании фильтра <code>| safe</code> или
+  <code>Markup()</code> с непроверенными данными.</p>
+</div>
+{% endblock %}

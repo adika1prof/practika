@@ -1,0 +1,32 @@
+[
+  {
+    "type": "transfer_in",
+    "amount": 100.0,
+    "date": "2026-05-19 08:42:04",
+    "note": "← adiya666"
+  },
+  {
+    "type": "deposit",
+    "amount": 5000.0,
+    "date": "2026-05-19 08:56:27",
+    "note": ""
+  },
+  {
+    "type": "transfer_out",
+    "amount": 200.0,
+    "date": "2026-05-19 08:56:42",
+    "note": "→ adiya666"
+  },
+  {
+    "type": "transfer_out",
+    "amount": 500.0,
+    "date": "2026-05-19 08:56:57",
+    "note": "→ sabinka123"
+  },
+  {
+    "type": "transfer_out",
+    "amount": 1000.0,
+    "date": "2026-05-19 08:57:21",
+    "note": "→ dosymbek"
+  }
+]
